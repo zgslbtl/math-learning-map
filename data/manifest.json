@@ -1,0 +1,15 @@
+{
+  "version": "0.1.0",
+  "updated_at": "2026-10-12",
+  "topics": 36,
+  "dependencies": 47,
+  "review_status": "unreviewed demonstration",
+  "files": {
+    "dependencies.json": "6089363d82b5a7414c8377c5d138944b9720e447847c8088f82b59323f516345",
+    "curriculum-alignment.json": "67a13f88cddedfd5b8041d544e82bf0c2476173d67341c4fae3716a09f6c9c6b",
+    "clusters.json": "2df0f7fc7dd8f5398b84ed9289647ab88f1669a325d166c488f3c2c3df106704",
+    "assessment-prompts.json": "b8aa5ae07ab2b8a4876df4c0239bdf4f61c1e99e99d4a1bd2b398960ccae394f",
+    "misconceptions.json": "53410ee44e99b78a4de53f42dd687b8d4919956cf533deaf5345a44bc9589d7a",
+    "topics.json": "ae5c48e030d23d4084199ef8a55291d24a745f876e78d1136d7364641e1a82af"
+  }
+}

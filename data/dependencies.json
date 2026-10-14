@@ -1,0 +1,707 @@
+[
+  {
+    "id": "rational--powers",
+    "source": "rational",
+    "target": "powers",
+    "relation_type": "hard_prerequisite",
+    "reason": "乘方以有理数乘法及符号运算为基础。",
+    "evidence_basis": "expert_judgement",
+    "confidence": "medium",
+    "review_status": "demo-draft",
+    "reviewed_by": [],
+    "source_refs": [
+      "original-demo-2026"
+    ],
+    "version": "0.1.0"
+  },
+  {
+    "id": "rational--expression",
+    "source": "rational",
+    "target": "expression",
+    "relation_type": "hard_prerequisite",
+    "reason": "代入求值需要有理数运算。",
+    "evidence_basis": "expert_judgement",
+    "confidence": "medium",
+    "review_status": "demo-draft",
+    "reviewed_by": [],
+    "source_refs": [
+      "original-demo-2026"
+    ],
+    "version": "0.1.0"
+  },
+  {
+    "id": "expression--polynomial",
+    "source": "expression",
+    "target": "polynomial",
+    "relation_type": "hard_prerequisite",
+    "reason": "整式是代数式中的一类，需要识别字母与项。",
+    "evidence_basis": "expert_judgement",
+    "confidence": "medium",
+    "review_status": "demo-draft",
+    "reviewed_by": [],
+    "source_refs": [
+      "original-demo-2026"
+    ],
+    "version": "0.1.0"
+  },
+  {
+    "id": "expression--equation",
+    "source": "expression",
+    "target": "equation",
+    "relation_type": "hard_prerequisite",
+    "reason": "方程使用代数式表示相等的数量关系。",
+    "evidence_basis": "expert_judgement",
+    "confidence": "medium",
+    "review_status": "demo-draft",
+    "reviewed_by": [],
+    "source_refs": [
+      "original-demo-2026"
+    ],
+    "version": "0.1.0"
+  },
+  {
+    "id": "equation--linear-equation",
+    "source": "equation",
+    "target": "linear-equation",
+    "relation_type": "hard_prerequisite",
+    "reason": "解一元一次方程需要先理解方程与解的含义。",
+    "evidence_basis": "expert_judgement",
+    "confidence": "medium",
+    "review_status": "demo-draft",
+    "reviewed_by": [],
+    "source_refs": [
+      "original-demo-2026"
+    ],
+    "version": "0.1.0"
+  },
+  {
+    "id": "linear-equation--system",
+    "source": "linear-equation",
+    "target": "system",
+    "relation_type": "hard_prerequisite",
+    "reason": "消元把二元问题转化为一元一次方程。",
+    "evidence_basis": "expert_judgement",
+    "confidence": "medium",
+    "review_status": "demo-draft",
+    "reviewed_by": [],
+    "source_refs": [
+      "original-demo-2026"
+    ],
+    "version": "0.1.0"
+  },
+  {
+    "id": "linear-equation--inequality",
+    "source": "linear-equation",
+    "target": "inequality",
+    "relation_type": "hard_prerequisite",
+    "reason": "等式变形为不等式变形提供参照，但负数乘除需改变方向。",
+    "evidence_basis": "expert_judgement",
+    "confidence": "medium",
+    "review_status": "demo-draft",
+    "reviewed_by": [],
+    "source_refs": [
+      "original-demo-2026"
+    ],
+    "version": "0.1.0"
+  },
+  {
+    "id": "polynomial--multiplication",
+    "source": "polynomial",
+    "target": "multiplication",
+    "relation_type": "hard_prerequisite",
+    "reason": "整式相乘需要识别项并合并同类项。",
+    "evidence_basis": "expert_judgement",
+    "confidence": "medium",
+    "review_status": "demo-draft",
+    "reviewed_by": [],
+    "source_refs": [
+      "original-demo-2026"
+    ],
+    "version": "0.1.0"
+  },
+  {
+    "id": "powers--multiplication",
+    "source": "powers",
+    "target": "multiplication",
+    "relation_type": "hard_prerequisite",
+    "reason": "单项式相乘需要同底数幂的运算。",
+    "evidence_basis": "expert_judgement",
+    "confidence": "medium",
+    "review_status": "demo-draft",
+    "reviewed_by": [],
+    "source_refs": [
+      "original-demo-2026"
+    ],
+    "version": "0.1.0"
+  },
+  {
+    "id": "multiplication--factorization",
+    "source": "multiplication",
+    "target": "factorization",
+    "relation_type": "hard_prerequisite",
+    "reason": "因式分解是整式乘法的逆向过程。",
+    "evidence_basis": "expert_judgement",
+    "confidence": "medium",
+    "review_status": "demo-draft",
+    "reviewed_by": [],
+    "source_refs": [
+      "original-demo-2026"
+    ],
+    "version": "0.1.0"
+  },
+  {
+    "id": "factorization--fractions",
+    "source": "factorization",
+    "target": "fractions",
+    "relation_type": "hard_prerequisite",
+    "reason": "分式约分与通分经常需要先将多项式分解。",
+    "evidence_basis": "expert_judgement",
+    "confidence": "medium",
+    "review_status": "demo-draft",
+    "reviewed_by": [],
+    "source_refs": [
+      "original-demo-2026"
+    ],
+    "version": "0.1.0"
+  },
+  {
+    "id": "rational--real",
+    "source": "rational",
+    "target": "real",
+    "relation_type": "hard_prerequisite",
+    "reason": "实数扩展了有理数的取值范围。",
+    "evidence_basis": "expert_judgement",
+    "confidence": "medium",
+    "review_status": "demo-draft",
+    "reviewed_by": [],
+    "source_refs": [
+      "original-demo-2026"
+    ],
+    "version": "0.1.0"
+  },
+  {
+    "id": "real--radicals",
+    "source": "real",
+    "target": "radicals",
+    "relation_type": "hard_prerequisite",
+    "reason": "二次根式运算需要理解算术平方根。",
+    "evidence_basis": "expert_judgement",
+    "confidence": "medium",
+    "review_status": "demo-draft",
+    "reviewed_by": [],
+    "source_refs": [
+      "original-demo-2026"
+    ],
+    "version": "0.1.0"
+  },
+  {
+    "id": "rational--coordinates",
+    "source": "rational",
+    "target": "coordinates",
+    "relation_type": "hard_prerequisite",
+    "reason": "坐标使用正负数表示方向和距离。",
+    "evidence_basis": "expert_judgement",
+    "confidence": "medium",
+    "review_status": "demo-draft",
+    "reviewed_by": [],
+    "source_refs": [
+      "original-demo-2026"
+    ],
+    "version": "0.1.0"
+  },
+  {
+    "id": "expression--function",
+    "source": "expression",
+    "target": "function",
+    "relation_type": "hard_prerequisite",
+    "reason": "函数关系式用代数式表达变量之间的对应。",
+    "evidence_basis": "expert_judgement",
+    "confidence": "medium",
+    "review_status": "demo-draft",
+    "reviewed_by": [],
+    "source_refs": [
+      "original-demo-2026"
+    ],
+    "version": "0.1.0"
+  },
+  {
+    "id": "coordinates--function-graph",
+    "source": "coordinates",
+    "target": "function-graph",
+    "relation_type": "hard_prerequisite",
+    "reason": "画函数图像需要根据有序数对描点。",
+    "evidence_basis": "expert_judgement",
+    "confidence": "medium",
+    "review_status": "demo-draft",
+    "reviewed_by": [],
+    "source_refs": [
+      "original-demo-2026"
+    ],
+    "version": "0.1.0"
+  },
+  {
+    "id": "function--function-graph",
+    "source": "function",
+    "target": "function-graph",
+    "relation_type": "hard_prerequisite",
+    "reason": "图像由满足函数对应关系的点组成。",
+    "evidence_basis": "expert_judgement",
+    "confidence": "medium",
+    "review_status": "demo-draft",
+    "reviewed_by": [],
+    "source_refs": [
+      "original-demo-2026"
+    ],
+    "version": "0.1.0"
+  },
+  {
+    "id": "function--linear-function",
+    "source": "function",
+    "target": "linear-function",
+    "relation_type": "hard_prerequisite",
+    "reason": "一次函数是函数的一种特定形式。",
+    "evidence_basis": "expert_judgement",
+    "confidence": "medium",
+    "review_status": "demo-draft",
+    "reviewed_by": [],
+    "source_refs": [
+      "original-demo-2026"
+    ],
+    "version": "0.1.0"
+  },
+  {
+    "id": "function-graph--linear-function",
+    "source": "function-graph",
+    "target": "linear-function",
+    "relation_type": "hard_prerequisite",
+    "reason": "研究一次函数性质需要将关系式与直线图像对应。",
+    "evidence_basis": "expert_judgement",
+    "confidence": "medium",
+    "review_status": "demo-draft",
+    "reviewed_by": [],
+    "source_refs": [
+      "original-demo-2026"
+    ],
+    "version": "0.1.0"
+  },
+  {
+    "id": "polynomial--quadratic-equation",
+    "source": "polynomial",
+    "target": "quadratic-equation",
+    "relation_type": "hard_prerequisite",
+    "reason": "识别和整理二次方程需要整式运算。",
+    "evidence_basis": "expert_judgement",
+    "confidence": "medium",
+    "review_status": "demo-draft",
+    "reviewed_by": [],
+    "source_refs": [
+      "original-demo-2026"
+    ],
+    "version": "0.1.0"
+  },
+  {
+    "id": "function--inverse-function",
+    "source": "function",
+    "target": "inverse-function",
+    "relation_type": "hard_prerequisite",
+    "reason": "反比例函数建立在函数对应关系的理解之上。",
+    "evidence_basis": "expert_judgement",
+    "confidence": "medium",
+    "review_status": "demo-draft",
+    "reviewed_by": [],
+    "source_refs": [
+      "original-demo-2026"
+    ],
+    "version": "0.1.0"
+  },
+  {
+    "id": "fractions--inverse-function",
+    "source": "fractions",
+    "target": "inverse-function",
+    "relation_type": "hard_prerequisite",
+    "reason": "理解 k/x 的意义与 x≠0 的定义域限制需要分式知识。",
+    "evidence_basis": "expert_judgement",
+    "confidence": "medium",
+    "review_status": "demo-draft",
+    "reviewed_by": [],
+    "source_refs": [
+      "original-demo-2026"
+    ],
+    "version": "0.1.0"
+  },
+  {
+    "id": "function--quadratic-function",
+    "source": "function",
+    "target": "quadratic-function",
+    "relation_type": "hard_prerequisite",
+    "reason": "二次函数是自变量与函数值之间的一种对应关系。",
+    "evidence_basis": "expert_judgement",
+    "confidence": "medium",
+    "review_status": "demo-draft",
+    "reviewed_by": [],
+    "source_refs": [
+      "original-demo-2026"
+    ],
+    "version": "0.1.0"
+  },
+  {
+    "id": "function-graph--quadratic-function",
+    "source": "function-graph",
+    "target": "quadratic-function",
+    "relation_type": "hard_prerequisite",
+    "reason": "描绘抛物线和识别顶点需要理解函数图像。",
+    "evidence_basis": "expert_judgement",
+    "confidence": "medium",
+    "review_status": "demo-draft",
+    "reviewed_by": [],
+    "source_refs": [
+      "original-demo-2026"
+    ],
+    "version": "0.1.0"
+  },
+  {
+    "id": "quadratic-equation--quadratic-function",
+    "source": "quadratic-equation",
+    "target": "quadratic-function",
+    "relation_type": "hard_prerequisite",
+    "reason": "研究二次函数与 x 轴的交点需要解对应的一元二次方程。",
+    "evidence_basis": "expert_judgement",
+    "confidence": "medium",
+    "review_status": "demo-draft",
+    "reviewed_by": [],
+    "source_refs": [
+      "original-demo-2026"
+    ],
+    "version": "0.1.0"
+  },
+  {
+    "id": "angles--triangle",
+    "source": "angles",
+    "target": "triangle",
+    "relation_type": "hard_prerequisite",
+    "reason": "研究三角形角的关系需要理解角与平行线。",
+    "evidence_basis": "expert_judgement",
+    "confidence": "medium",
+    "review_status": "demo-draft",
+    "reviewed_by": [],
+    "source_refs": [
+      "original-demo-2026"
+    ],
+    "version": "0.1.0"
+  },
+  {
+    "id": "triangle--congruence",
+    "source": "triangle",
+    "target": "congruence",
+    "relation_type": "hard_prerequisite",
+    "reason": "全等判定依赖三角形的边角及对应关系。",
+    "evidence_basis": "expert_judgement",
+    "confidence": "medium",
+    "review_status": "demo-draft",
+    "reviewed_by": [],
+    "source_refs": [
+      "original-demo-2026"
+    ],
+    "version": "0.1.0"
+  },
+  {
+    "id": "triangle--pythagoras",
+    "source": "triangle",
+    "target": "pythagoras",
+    "relation_type": "hard_prerequisite",
+    "reason": "勾股定理需要识别直角三角形与斜边。",
+    "evidence_basis": "expert_judgement",
+    "confidence": "medium",
+    "review_status": "demo-draft",
+    "reviewed_by": [],
+    "source_refs": [
+      "original-demo-2026"
+    ],
+    "version": "0.1.0"
+  },
+  {
+    "id": "radicals--pythagoras",
+    "source": "radicals",
+    "target": "pythagoras",
+    "relation_type": "hard_prerequisite",
+    "reason": "由边长平方求边长需要算术平方根。",
+    "evidence_basis": "expert_judgement",
+    "confidence": "medium",
+    "review_status": "demo-draft",
+    "reviewed_by": [],
+    "source_refs": [
+      "original-demo-2026"
+    ],
+    "version": "0.1.0"
+  },
+  {
+    "id": "congruence--parallelogram",
+    "source": "congruence",
+    "target": "parallelogram",
+    "relation_type": "hard_prerequisite",
+    "reason": "用对角线构造全等三角形可证明平行四边形性质。",
+    "evidence_basis": "expert_judgement",
+    "confidence": "medium",
+    "review_status": "demo-draft",
+    "reviewed_by": [],
+    "source_refs": [
+      "original-demo-2026"
+    ],
+    "version": "0.1.0"
+  },
+  {
+    "id": "triangle--similarity",
+    "source": "triangle",
+    "target": "similarity",
+    "relation_type": "hard_prerequisite",
+    "reason": "相似三角形需要正确识别对应边与对应角。",
+    "evidence_basis": "expert_judgement",
+    "confidence": "medium",
+    "review_status": "demo-draft",
+    "reviewed_by": [],
+    "source_refs": [
+      "original-demo-2026"
+    ],
+    "version": "0.1.0"
+  },
+  {
+    "id": "angles--circle",
+    "source": "angles",
+    "target": "circle",
+    "relation_type": "hard_prerequisite",
+    "reason": "圆周角和圆心角的研究需要角的基本概念。",
+    "evidence_basis": "expert_judgement",
+    "confidence": "medium",
+    "review_status": "demo-draft",
+    "reviewed_by": [],
+    "source_refs": [
+      "original-demo-2026"
+    ],
+    "version": "0.1.0"
+  },
+  {
+    "id": "similarity--trigonometry",
+    "source": "similarity",
+    "target": "trigonometry",
+    "relation_type": "hard_prerequisite",
+    "reason": "相似保证同一锐角的直角三角形边长比不变。",
+    "evidence_basis": "expert_judgement",
+    "confidence": "medium",
+    "review_status": "demo-draft",
+    "reviewed_by": [],
+    "source_refs": [
+      "original-demo-2026"
+    ],
+    "version": "0.1.0"
+  },
+  {
+    "id": "data--mean",
+    "source": "data",
+    "target": "mean",
+    "relation_type": "hard_prerequisite",
+    "reason": "平均数需要明确数据及观测个数。",
+    "evidence_basis": "expert_judgement",
+    "confidence": "medium",
+    "review_status": "demo-draft",
+    "reviewed_by": [],
+    "source_refs": [
+      "original-demo-2026"
+    ],
+    "version": "0.1.0"
+  },
+  {
+    "id": "data--median",
+    "source": "data",
+    "target": "median",
+    "relation_type": "hard_prerequisite",
+    "reason": "中位数来自收集的数据并要求排序。",
+    "evidence_basis": "expert_judgement",
+    "confidence": "medium",
+    "review_status": "demo-draft",
+    "reviewed_by": [],
+    "source_refs": [
+      "original-demo-2026"
+    ],
+    "version": "0.1.0"
+  },
+  {
+    "id": "mean--distribution",
+    "source": "mean",
+    "target": "distribution",
+    "relation_type": "hard_prerequisite",
+    "reason": "比较数据分布需理解集中趋势的指标。",
+    "evidence_basis": "expert_judgement",
+    "confidence": "medium",
+    "review_status": "demo-draft",
+    "reviewed_by": [],
+    "source_refs": [
+      "original-demo-2026"
+    ],
+    "version": "0.1.0"
+  },
+  {
+    "id": "median--distribution",
+    "source": "median",
+    "target": "distribution",
+    "relation_type": "hard_prerequisite",
+    "reason": "中位数帮助描述偏斜或有极端值的数据分布。",
+    "evidence_basis": "expert_judgement",
+    "confidence": "medium",
+    "review_status": "demo-draft",
+    "reviewed_by": [],
+    "source_refs": [
+      "original-demo-2026"
+    ],
+    "version": "0.1.0"
+  },
+  {
+    "id": "rational--probability",
+    "source": "rational",
+    "target": "probability",
+    "relation_type": "hard_prerequisite",
+    "reason": "概率的数量表示需要分数与比例运算。",
+    "evidence_basis": "expert_judgement",
+    "confidence": "medium",
+    "review_status": "demo-draft",
+    "reviewed_by": [],
+    "source_refs": [
+      "original-demo-2026"
+    ],
+    "version": "0.1.0"
+  },
+  {
+    "id": "data--survey",
+    "source": "data",
+    "target": "survey",
+    "relation_type": "hard_prerequisite",
+    "reason": "调查设计首先需要理解总体、样本和数据收集。",
+    "evidence_basis": "expert_judgement",
+    "confidence": "medium",
+    "review_status": "demo-draft",
+    "reviewed_by": [],
+    "source_refs": [
+      "original-demo-2026"
+    ],
+    "version": "0.1.0"
+  },
+  {
+    "id": "distribution--survey",
+    "source": "distribution",
+    "target": "survey",
+    "relation_type": "hard_prerequisite",
+    "reason": "解释调查结果需要综合分析数据分布。",
+    "evidence_basis": "expert_judgement",
+    "confidence": "medium",
+    "review_status": "demo-draft",
+    "reviewed_by": [],
+    "source_refs": [
+      "original-demo-2026"
+    ],
+    "version": "0.1.0"
+  },
+  {
+    "id": "factorization--quadratic-equation",
+    "source": "factorization",
+    "target": "quadratic-equation",
+    "relation_type": "supporting",
+    "reason": "部分一元二次方程需要将二次式因式分解，并利用零乘积性质求解。其他方法也可解方程，因此这里标为支持关系。",
+    "evidence_basis": "expert_judgement",
+    "confidence": "medium",
+    "review_status": "demo-draft",
+    "reviewed_by": [],
+    "source_refs": [
+      "original-demo-2026"
+    ],
+    "version": "0.1.0"
+  },
+  {
+    "id": "linear-function--quadratic-function",
+    "source": "linear-function",
+    "target": "quadratic-function",
+    "relation_type": "supporting",
+    "reason": "一次函数的图像经验有助于比较增减趋势与截距，但直线性质不能直接套用于抛物线。",
+    "evidence_basis": "expert_judgement",
+    "confidence": "medium",
+    "review_status": "demo-draft",
+    "reviewed_by": [],
+    "source_refs": [
+      "original-demo-2026"
+    ],
+    "version": "0.1.0"
+  },
+  {
+    "id": "radicals--quadratic-equation",
+    "source": "radicals",
+    "target": "quadratic-equation",
+    "relation_type": "supporting",
+    "reason": "使用求根公式时需要进行二次根式运算。",
+    "evidence_basis": "expert_judgement",
+    "confidence": "medium",
+    "review_status": "demo-draft",
+    "reviewed_by": [],
+    "source_refs": [
+      "original-demo-2026"
+    ],
+    "version": "0.1.0"
+  },
+  {
+    "id": "linear-equation--modeling",
+    "source": "linear-equation",
+    "target": "modeling",
+    "relation_type": "application",
+    "reason": "可把实际情境的等量关系写成一元一次方程求解。",
+    "evidence_basis": "expert_judgement",
+    "confidence": "medium",
+    "review_status": "demo-draft",
+    "reviewed_by": [],
+    "source_refs": [
+      "original-demo-2026"
+    ],
+    "version": "0.1.0"
+  },
+  {
+    "id": "quadratic-function--optimization",
+    "source": "quadratic-function",
+    "target": "optimization",
+    "relation_type": "application",
+    "reason": "用抛物线顶点分析情境中的最值，同时检查定义域。",
+    "evidence_basis": "expert_judgement",
+    "confidence": "medium",
+    "review_status": "demo-draft",
+    "reviewed_by": [],
+    "source_refs": [
+      "original-demo-2026"
+    ],
+    "version": "0.1.0"
+  },
+  {
+    "id": "pythagoras--circle",
+    "source": "pythagoras",
+    "target": "circle",
+    "relation_type": "supporting",
+    "reason": "直角三角形可辅助研究弦长与圆心距。",
+    "evidence_basis": "expert_judgement",
+    "confidence": "medium",
+    "review_status": "demo-draft",
+    "reviewed_by": [],
+    "source_refs": [
+      "original-demo-2026"
+    ],
+    "version": "0.1.0"
+  },
+  {
+    "id": "probability--survey",
+    "source": "probability",
+    "target": "survey",
+    "relation_type": "supporting",
+    "reason": "概率观念可能帮助理解随机抽样；具体依赖强度需要教师评议。",
+    "evidence_basis": "inferred_candidate",
+    "confidence": "candidate",
+    "review_status": "candidate",
+    "reviewed_by": [],
+    "source_refs": [
+      "original-demo-2026"
+    ],
+    "version": "0.1.0"
+  }
+]

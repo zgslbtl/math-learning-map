@@ -1,0 +1,26 @@
+[
+  {
+    "id": "number_algebra",
+    "name_zh": "数与代数",
+    "name_en": "NUMBER & ALGEBRA",
+    "color": "#b76d36"
+  },
+  {
+    "id": "geometry",
+    "name_zh": "图形与几何",
+    "name_en": "GEOMETRY",
+    "color": "#527d94"
+  },
+  {
+    "id": "statistics",
+    "name_zh": "统计与概率",
+    "name_en": "STATISTICS & PROBABILITY",
+    "color": "#65846c"
+  },
+  {
+    "id": "practice",
+    "name_zh": "综合与实践",
+    "name_en": "INTEGRATED PRACTICE",
+    "color": "#887397"
+  }
+]

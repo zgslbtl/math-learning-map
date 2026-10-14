@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite this software prototype; its dataset is unreviewed."
+title: "Math Learning Map: An Open Junior Secondary Mathematics Atlas"
+type: software
+authors:
+  - name: "Math Learning Map contributors"
+version: 0.1.0
+date-released: 2026-10-12
+license: MIT
+abstract: "A Chinese-first demonstration of mathematical prerequisite relationships, self-check and teaching pathways."

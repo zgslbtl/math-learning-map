@@ -1,0 +1,7 @@
+node_modules
+.next
+output
+.playwright-cli
+data
+schema
+package-lock.json

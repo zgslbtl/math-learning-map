@@ -1,0 +1,218 @@
+[
+  {
+    "topic_id": "rational",
+    "items": [
+      "负数绝对值越大，数值反而越小。"
+    ]
+  },
+  {
+    "topic_id": "powers",
+    "items": [
+      "(−2)² 与 −2² 的值不同。"
+    ]
+  },
+  {
+    "topic_id": "expression",
+    "items": [
+      "2a 表示 2 与 a 相乘。"
+    ]
+  },
+  {
+    "topic_id": "polynomial",
+    "items": [
+      "x² 与 x 不是同类项。"
+    ]
+  },
+  {
+    "topic_id": "equation",
+    "items": [
+      "方程的解必须使等式成立。"
+    ]
+  },
+  {
+    "topic_id": "linear-equation",
+    "items": [
+      "移项变号来自等式两边同时加减。"
+    ]
+  },
+  {
+    "topic_id": "system",
+    "items": [
+      "方程组的解必须同时满足两个方程。"
+    ]
+  },
+  {
+    "topic_id": "inequality",
+    "items": [
+      "乘除负数时不等号方向改变。"
+    ]
+  },
+  {
+    "topic_id": "multiplication",
+    "items": [
+      "(a+b)² 不等于 a²+b²。"
+    ]
+  },
+  {
+    "topic_id": "factorization",
+    "items": [
+      "因式分解的结果必须是乘积形式。"
+    ]
+  },
+  {
+    "topic_id": "fractions",
+    "items": [
+      "约分不能忽略原式分母非零的条件。"
+    ]
+  },
+  {
+    "topic_id": "real",
+    "items": [
+      "√9 是算术平方根；9 的平方根是 ±3。"
+    ]
+  },
+  {
+    "topic_id": "radicals",
+    "items": [
+      "√(a+b) 一般不等于 √a+√b。"
+    ]
+  },
+  {
+    "topic_id": "coordinates",
+    "items": [
+      "横坐标与纵坐标不能交换。"
+    ]
+  },
+  {
+    "topic_id": "function",
+    "items": [
+      "一个 x 不能同时对应两个不同的 y。"
+    ]
+  },
+  {
+    "topic_id": "function-graph",
+    "items": [
+      "图像上的点都要满足函数关系式。"
+    ]
+  },
+  {
+    "topic_id": "linear-function",
+    "items": [
+      "k 的正负决定增减趋势，不是 b。"
+    ]
+  },
+  {
+    "topic_id": "quadratic-equation",
+    "items": [
+      "除以含未知数的式子可能丢失零值解。"
+    ]
+  },
+  {
+    "topic_id": "inverse-function",
+    "items": [
+      "自变量 x 不能取零。"
+    ]
+  },
+  {
+    "topic_id": "quadratic-function",
+    "items": [
+      "a 决定开口方向；顶点横坐标不是简单的 b。"
+    ]
+  },
+  {
+    "topic_id": "angles",
+    "items": [
+      "同位角相等需要平行条件。"
+    ]
+  },
+  {
+    "topic_id": "triangle",
+    "items": [
+      "三条线段成三角形须满足两边和大于第三边。"
+    ]
+  },
+  {
+    "topic_id": "congruence",
+    "items": [
+      "AAA 不是全等判定条件。"
+    ]
+  },
+  {
+    "topic_id": "pythagoras",
+    "items": [
+      "a²+b²=c² 中 c 必须是斜边。"
+    ]
+  },
+  {
+    "topic_id": "parallelogram",
+    "items": [
+      "平行四边形对角线不一定相等。"
+    ]
+  },
+  {
+    "topic_id": "similarity",
+    "items": [
+      "面积比是相似比的平方。"
+    ]
+  },
+  {
+    "topic_id": "circle",
+    "items": [
+      "圆周角定理需要对应同弧条件。"
+    ]
+  },
+  {
+    "topic_id": "trigonometry",
+    "items": [
+      "正弦的分母是斜边，不是邻边。"
+    ]
+  },
+  {
+    "topic_id": "data",
+    "items": [
+      "样本数量大不保证有代表性。"
+    ]
+  },
+  {
+    "topic_id": "mean",
+    "items": [
+      "平均数容易受极端值影响。"
+    ]
+  },
+  {
+    "topic_id": "median",
+    "items": [
+      "找中位数前必须先排序。"
+    ]
+  },
+  {
+    "topic_id": "distribution",
+    "items": [
+      "平均数相同不意味着分布相同。"
+    ]
+  },
+  {
+    "topic_id": "probability",
+    "items": [
+      "只有等可能结果才能直接用数量比计算。"
+    ]
+  },
+  {
+    "topic_id": "modeling",
+    "items": [
+      "计算结果还要回到情境检查。"
+    ]
+  },
+  {
+    "topic_id": "optimization",
+    "items": [
+      "实际问题的定义域可能限制顶点的使用。"
+    ]
+  },
+  {
+    "topic_id": "survey",
+    "items": [
+      "相关关系不自动表示因果关系。"
+    ]
+  }
+]

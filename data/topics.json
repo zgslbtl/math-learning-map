@@ -1,0 +1,1442 @@
+[
+  {
+    "id": "rational",
+    "name_zh": "有理数",
+    "name_en": "Rational numbers",
+    "grade": 7,
+    "semester": 1,
+    "domain": "number_algebra",
+    "cluster": "number_algebra",
+    "description": "用正数、负数和零表示数量，进行有理数运算。",
+    "learning_objectives": [
+      "用正数、负数和零表示数量，进行有理数运算。"
+    ],
+    "mastery_evidence": [
+      "能独立回答：计算 −3 + 5。",
+      "能说明理由，并识别这一误区：负数绝对值越大，数值反而越小。"
+    ],
+    "common_misconceptions": [
+      "负数绝对值越大，数值反而越小。"
+    ],
+    "assessment_prompts": [
+      {
+        "question": "计算 −3 + 5。",
+        "answer": "2"
+      }
+    ],
+    "difficulty": 1,
+    "curriculum_refs": [
+      "cn-math-2022-domain-number_algebra"
+    ],
+    "source_refs": [
+      "original-demo-2026"
+    ],
+    "review_status": "demo-draft",
+    "reviewed_by": [],
+    "version": "0.1.0",
+    "updated_at": "2026-10-12",
+    "x": 120,
+    "y": 90,
+    "importance": 2
+  },
+  {
+    "id": "powers",
+    "name_zh": "乘方",
+    "name_en": "Powers",
+    "grade": 7,
+    "semester": 1,
+    "domain": "number_algebra",
+    "cluster": "number_algebra",
+    "description": "理解相同因数连乘与乘方的运算顺序。",
+    "learning_objectives": [
+      "理解相同因数连乘与乘方的运算顺序。"
+    ],
+    "mastery_evidence": [
+      "能独立回答：计算 (−2)³。",
+      "能说明理由，并识别这一误区：(−2)² 与 −2² 的值不同。"
+    ],
+    "common_misconceptions": [
+      "(−2)² 与 −2² 的值不同。"
+    ],
+    "assessment_prompts": [
+      {
+        "question": "计算 (−2)³。",
+        "answer": "−8"
+      }
+    ],
+    "difficulty": 1,
+    "curriculum_refs": [
+      "cn-math-2022-domain-number_algebra"
+    ],
+    "source_refs": [
+      "original-demo-2026"
+    ],
+    "review_status": "demo-draft",
+    "reviewed_by": [],
+    "version": "0.1.0",
+    "updated_at": "2026-10-12",
+    "x": 265,
+    "y": 105,
+    "importance": 1
+  },
+  {
+    "id": "expression",
+    "name_zh": "代数式",
+    "name_en": "Algebraic expressions",
+    "grade": 7,
+    "semester": 1,
+    "domain": "number_algebra",
+    "cluster": "number_algebra",
+    "description": "用字母和运算符号表达数量关系。",
+    "learning_objectives": [
+      "用字母和运算符号表达数量关系。"
+    ],
+    "mastery_evidence": [
+      "能独立回答：当 a=3 时，2a+1 等于多少？",
+      "能说明理由，并识别这一误区：2a 表示 2 与 a 相乘。"
+    ],
+    "common_misconceptions": [
+      "2a 表示 2 与 a 相乘。"
+    ],
+    "assessment_prompts": [
+      {
+        "question": "当 a=3 时，2a+1 等于多少？",
+        "answer": "7"
+      }
+    ],
+    "difficulty": 1,
+    "curriculum_refs": [
+      "cn-math-2022-domain-number_algebra"
+    ],
+    "source_refs": [
+      "original-demo-2026"
+    ],
+    "review_status": "demo-draft",
+    "reviewed_by": [],
+    "version": "0.1.0",
+    "updated_at": "2026-10-12",
+    "x": 115,
+    "y": 180,
+    "importance": 2
+  },
+  {
+    "id": "polynomial",
+    "name_zh": "整式",
+    "name_en": "Polynomials",
+    "grade": 7,
+    "semester": 1,
+    "domain": "number_algebra",
+    "cluster": "number_algebra",
+    "description": "识别单项式、多项式并合并同类项。",
+    "learning_objectives": [
+      "识别单项式、多项式并合并同类项。"
+    ],
+    "mastery_evidence": [
+      "能独立回答：化简 3x+2x−1。",
+      "能说明理由，并识别这一误区：x² 与 x 不是同类项。"
+    ],
+    "common_misconceptions": [
+      "x² 与 x 不是同类项。"
+    ],
+    "assessment_prompts": [
+      {
+        "question": "化简 3x+2x−1。",
+        "answer": "5x−1"
+      }
+    ],
+    "difficulty": 1,
+    "curriculum_refs": [
+      "cn-math-2022-domain-number_algebra"
+    ],
+    "source_refs": [
+      "original-demo-2026"
+    ],
+    "review_status": "demo-draft",
+    "reviewed_by": [],
+    "version": "0.1.0",
+    "updated_at": "2026-10-12",
+    "x": 255,
+    "y": 230,
+    "importance": 1
+  },
+  {
+    "id": "equation",
+    "name_zh": "方程",
+    "name_en": "Equations",
+    "grade": 7,
+    "semester": 1,
+    "domain": "number_algebra",
+    "cluster": "number_algebra",
+    "description": "用含未知数的等式表示相等关系。",
+    "learning_objectives": [
+      "用含未知数的等式表示相等关系。"
+    ],
+    "mastery_evidence": [
+      "能独立回答：x+2=5 的解是多少？",
+      "能说明理由，并识别这一误区：方程的解必须使等式成立。"
+    ],
+    "common_misconceptions": [
+      "方程的解必须使等式成立。"
+    ],
+    "assessment_prompts": [
+      {
+        "question": "x+2=5 的解是多少？",
+        "answer": "x=3"
+      }
+    ],
+    "difficulty": 1,
+    "curriculum_refs": [
+      "cn-math-2022-domain-number_algebra"
+    ],
+    "source_refs": [
+      "original-demo-2026"
+    ],
+    "review_status": "demo-draft",
+    "reviewed_by": [],
+    "version": "0.1.0",
+    "updated_at": "2026-10-12",
+    "x": 70,
+    "y": 280,
+    "importance": 1
+  },
+  {
+    "id": "linear-equation",
+    "name_zh": "一元一次方程",
+    "name_en": "Linear equations",
+    "grade": 7,
+    "semester": 1,
+    "domain": "number_algebra",
+    "cluster": "number_algebra",
+    "description": "利用等式性质求解只含一个未知数的一次方程。",
+    "learning_objectives": [
+      "利用等式性质求解只含一个未知数的一次方程。"
+    ],
+    "mastery_evidence": [
+      "能独立回答：解方程 2x+3=9。",
+      "能说明理由，并识别这一误区：移项变号来自等式两边同时加减。"
+    ],
+    "common_misconceptions": [
+      "移项变号来自等式两边同时加减。"
+    ],
+    "assessment_prompts": [
+      {
+        "question": "解方程 2x+3=9。",
+        "answer": "x=3"
+      }
+    ],
+    "difficulty": 1,
+    "curriculum_refs": [
+      "cn-math-2022-domain-number_algebra"
+    ],
+    "source_refs": [
+      "original-demo-2026"
+    ],
+    "review_status": "demo-draft",
+    "reviewed_by": [],
+    "version": "0.1.0",
+    "updated_at": "2026-10-12",
+    "x": 140,
+    "y": 370,
+    "importance": 1
+  },
+  {
+    "id": "system",
+    "name_zh": "二元一次方程组",
+    "name_en": "Linear systems",
+    "grade": 7,
+    "semester": 1,
+    "domain": "number_algebra",
+    "cluster": "number_algebra",
+    "description": "用代入或加减消元求两个未知数的共同解。",
+    "learning_objectives": [
+      "用代入或加减消元求两个未知数的共同解。"
+    ],
+    "mastery_evidence": [
+      "能独立回答：x+y=5，x−y=1，求 x、y。",
+      "能说明理由，并识别这一误区：方程组的解必须同时满足两个方程。"
+    ],
+    "common_misconceptions": [
+      "方程组的解必须同时满足两个方程。"
+    ],
+    "assessment_prompts": [
+      {
+        "question": "x+y=5，x−y=1，求 x、y。",
+        "answer": "x=3，y=2"
+      }
+    ],
+    "difficulty": 1,
+    "curriculum_refs": [
+      "cn-math-2022-domain-number_algebra"
+    ],
+    "source_refs": [
+      "original-demo-2026"
+    ],
+    "review_status": "demo-draft",
+    "reviewed_by": [],
+    "version": "0.1.0",
+    "updated_at": "2026-10-12",
+    "x": 55,
+    "y": 475,
+    "importance": 1
+  },
+  {
+    "id": "inequality",
+    "name_zh": "一元一次不等式",
+    "name_en": "Linear inequalities",
+    "grade": 7,
+    "semester": 1,
+    "domain": "number_algebra",
+    "cluster": "number_algebra",
+    "description": "理解不等关系并在数轴上表示解集。",
+    "learning_objectives": [
+      "理解不等关系并在数轴上表示解集。"
+    ],
+    "mastery_evidence": [
+      "能独立回答：解 −2x>4。",
+      "能说明理由，并识别这一误区：乘除负数时不等号方向改变。"
+    ],
+    "common_misconceptions": [
+      "乘除负数时不等号方向改变。"
+    ],
+    "assessment_prompts": [
+      {
+        "question": "解 −2x>4。",
+        "answer": "x<−2"
+      }
+    ],
+    "difficulty": 1,
+    "curriculum_refs": [
+      "cn-math-2022-domain-number_algebra"
+    ],
+    "source_refs": [
+      "original-demo-2026"
+    ],
+    "review_status": "demo-draft",
+    "reviewed_by": [],
+    "version": "0.1.0",
+    "updated_at": "2026-10-12",
+    "x": 190,
+    "y": 485,
+    "importance": 1
+  },
+  {
+    "id": "multiplication",
+    "name_zh": "整式乘法",
+    "name_en": "Polynomial multiplication",
+    "grade": 8,
+    "semester": 1,
+    "domain": "number_algebra",
+    "cluster": "number_algebra",
+    "description": "用分配律与乘法公式展开整式乘积。",
+    "learning_objectives": [
+      "用分配律与乘法公式展开整式乘积。"
+    ],
+    "mastery_evidence": [
+      "能独立回答：展开 (x+2)(x+3)。",
+      "能说明理由，并识别这一误区：(a+b)² 不等于 a²+b²。"
+    ],
+    "common_misconceptions": [
+      "(a+b)² 不等于 a²+b²。"
+    ],
+    "assessment_prompts": [
+      {
+        "question": "展开 (x+2)(x+3)。",
+        "answer": "x²+5x+6"
+      }
+    ],
+    "difficulty": 2,
+    "curriculum_refs": [
+      "cn-math-2022-domain-number_algebra"
+    ],
+    "source_refs": [
+      "original-demo-2026"
+    ],
+    "review_status": "demo-draft",
+    "reviewed_by": [],
+    "version": "0.1.0",
+    "updated_at": "2026-10-12",
+    "x": 315,
+    "y": 345,
+    "importance": 1
+  },
+  {
+    "id": "factorization",
+    "name_zh": "因式分解",
+    "name_en": "Factorization",
+    "grade": 8,
+    "semester": 1,
+    "domain": "number_algebra",
+    "cluster": "number_algebra",
+    "description": "把一个多项式写成几个整式的乘积。",
+    "learning_objectives": [
+      "把一个多项式写成几个整式的乘积。"
+    ],
+    "mastery_evidence": [
+      "能独立回答：分解因式 x²−5x+6。",
+      "能说明理由，并识别这一误区：因式分解的结果必须是乘积形式。"
+    ],
+    "common_misconceptions": [
+      "因式分解的结果必须是乘积形式。"
+    ],
+    "assessment_prompts": [
+      {
+        "question": "分解因式 x²−5x+6。",
+        "answer": "(x−2)(x−3)"
+      }
+    ],
+    "difficulty": 2,
+    "curriculum_refs": [
+      "cn-math-2022-domain-number_algebra"
+    ],
+    "source_refs": [
+      "original-demo-2026"
+    ],
+    "review_status": "demo-draft",
+    "reviewed_by": [],
+    "version": "0.1.0",
+    "updated_at": "2026-10-12",
+    "x": 300,
+    "y": 450,
+    "importance": 2
+  },
+  {
+    "id": "fractions",
+    "name_zh": "分式",
+    "name_en": "Rational expressions",
+    "grade": 8,
+    "semester": 1,
+    "domain": "number_algebra",
+    "cluster": "number_algebra",
+    "description": "理解分母含字母的式子及其取值限制。",
+    "learning_objectives": [
+      "理解分母含字母的式子及其取值限制。"
+    ],
+    "mastery_evidence": [
+      "能独立回答：分式 1/(x−2) 在什么条件下有意义？",
+      "能说明理由，并识别这一误区：约分不能忽略原式分母非零的条件。"
+    ],
+    "common_misconceptions": [
+      "约分不能忽略原式分母非零的条件。"
+    ],
+    "assessment_prompts": [
+      {
+        "question": "分式 1/(x−2) 在什么条件下有意义？",
+        "answer": "x≠2"
+      }
+    ],
+    "difficulty": 2,
+    "curriculum_refs": [
+      "cn-math-2022-domain-number_algebra"
+    ],
+    "source_refs": [
+      "original-demo-2026"
+    ],
+    "review_status": "demo-draft",
+    "reviewed_by": [],
+    "version": "0.1.0",
+    "updated_at": "2026-10-12",
+    "x": 285,
+    "y": 555,
+    "importance": 1
+  },
+  {
+    "id": "real",
+    "name_zh": "实数",
+    "name_en": "Real numbers",
+    "grade": 8,
+    "semester": 1,
+    "domain": "number_algebra",
+    "cluster": "number_algebra",
+    "description": "用平方根和无理数扩展数的范围。",
+    "learning_objectives": [
+      "用平方根和无理数扩展数的范围。"
+    ],
+    "mastery_evidence": [
+      "能独立回答：√9 等于多少？",
+      "能说明理由，并识别这一误区：√9 是算术平方根；9 的平方根是 ±3。"
+    ],
+    "common_misconceptions": [
+      "√9 是算术平方根；9 的平方根是 ±3。"
+    ],
+    "assessment_prompts": [
+      {
+        "question": "√9 等于多少？",
+        "answer": "3"
+      }
+    ],
+    "difficulty": 2,
+    "curriculum_refs": [
+      "cn-math-2022-domain-number_algebra"
+    ],
+    "source_refs": [
+      "original-demo-2026"
+    ],
+    "review_status": "demo-draft",
+    "reviewed_by": [],
+    "version": "0.1.0",
+    "updated_at": "2026-10-12",
+    "x": 405,
+    "y": 195,
+    "importance": 1
+  },
+  {
+    "id": "radicals",
+    "name_zh": "二次根式",
+    "name_en": "Quadratic radicals",
+    "grade": 8,
+    "semester": 1,
+    "domain": "number_algebra",
+    "cluster": "number_algebra",
+    "description": "化简和运算形如 √a 的二次根式。",
+    "learning_objectives": [
+      "化简和运算形如 √a 的二次根式。"
+    ],
+    "mastery_evidence": [
+      "能独立回答：化简 √12。",
+      "能说明理由，并识别这一误区：√(a+b) 一般不等于 √a+√b。"
+    ],
+    "common_misconceptions": [
+      "√(a+b) 一般不等于 √a+√b。"
+    ],
+    "assessment_prompts": [
+      {
+        "question": "化简 √12。",
+        "answer": "2√3"
+      }
+    ],
+    "difficulty": 2,
+    "curriculum_refs": [
+      "cn-math-2022-domain-number_algebra"
+    ],
+    "source_refs": [
+      "original-demo-2026"
+    ],
+    "review_status": "demo-draft",
+    "reviewed_by": [],
+    "version": "0.1.0",
+    "updated_at": "2026-10-12",
+    "x": 405,
+    "y": 300,
+    "importance": 1
+  },
+  {
+    "id": "coordinates",
+    "name_zh": "平面直角坐标系",
+    "name_en": "Coordinates",
+    "grade": 7,
+    "semester": 1,
+    "domain": "number_algebra",
+    "cluster": "number_algebra",
+    "description": "用有序数对确定平面中的点。",
+    "learning_objectives": [
+      "用有序数对确定平面中的点。"
+    ],
+    "mastery_evidence": [
+      "能独立回答：点 (−2,3) 位于第几象限？",
+      "能说明理由，并识别这一误区：横坐标与纵坐标不能交换。"
+    ],
+    "common_misconceptions": [
+      "横坐标与纵坐标不能交换。"
+    ],
+    "assessment_prompts": [
+      {
+        "question": "点 (−2,3) 位于第几象限？",
+        "answer": "第二象限"
+      }
+    ],
+    "difficulty": 1,
+    "curriculum_refs": [
+      "cn-math-2022-domain-number_algebra"
+    ],
+    "source_refs": [
+      "original-demo-2026"
+    ],
+    "review_status": "demo-draft",
+    "reviewed_by": [],
+    "version": "0.1.0",
+    "updated_at": "2026-10-12",
+    "x": 460,
+    "y": 405,
+    "importance": 1
+  },
+  {
+    "id": "function",
+    "name_zh": "函数概念",
+    "name_en": "Functions",
+    "grade": 8,
+    "semester": 1,
+    "domain": "number_algebra",
+    "cluster": "functions",
+    "description": "理解一个自变量值对应唯一函数值的变化关系。",
+    "learning_objectives": [
+      "理解一个自变量值对应唯一函数值的变化关系。"
+    ],
+    "mastery_evidence": [
+      "能独立回答：y=2x+1 中 x=2 时 y 是多少？",
+      "能说明理由，并识别这一误区：一个 x 不能同时对应两个不同的 y。"
+    ],
+    "common_misconceptions": [
+      "一个 x 不能同时对应两个不同的 y。"
+    ],
+    "assessment_prompts": [
+      {
+        "question": "y=2x+1 中 x=2 时 y 是多少？",
+        "answer": "5"
+      }
+    ],
+    "difficulty": 2,
+    "curriculum_refs": [
+      "cn-math-2022-domain-number_algebra"
+    ],
+    "source_refs": [
+      "original-demo-2026"
+    ],
+    "review_status": "demo-draft",
+    "reviewed_by": [],
+    "version": "0.1.0",
+    "updated_at": "2026-10-12",
+    "x": 440,
+    "y": 510,
+    "importance": 2
+  },
+  {
+    "id": "function-graph",
+    "name_zh": "函数图像",
+    "name_en": "Function graphs",
+    "grade": 8,
+    "semester": 1,
+    "domain": "number_algebra",
+    "cluster": "functions",
+    "description": "用坐标平面上的点呈现变量之间的对应关系。",
+    "learning_objectives": [
+      "用坐标平面上的点呈现变量之间的对应关系。"
+    ],
+    "mastery_evidence": [
+      "能独立回答：点 (2,5) 在 y=2x+1 的图像上吗？",
+      "能说明理由，并识别这一误区：图像上的点都要满足函数关系式。"
+    ],
+    "common_misconceptions": [
+      "图像上的点都要满足函数关系式。"
+    ],
+    "assessment_prompts": [
+      {
+        "question": "点 (2,5) 在 y=2x+1 的图像上吗？",
+        "answer": "在，因为 5=2×2+1。"
+      }
+    ],
+    "difficulty": 2,
+    "curriculum_refs": [
+      "cn-math-2022-domain-number_algebra"
+    ],
+    "source_refs": [
+      "original-demo-2026"
+    ],
+    "review_status": "demo-draft",
+    "reviewed_by": [],
+    "version": "0.1.0",
+    "updated_at": "2026-10-12",
+    "x": 540,
+    "y": 595,
+    "importance": 1
+  },
+  {
+    "id": "linear-function",
+    "name_zh": "一次函数",
+    "name_en": "Linear functions",
+    "grade": 8,
+    "semester": 1,
+    "domain": "number_algebra",
+    "cluster": "functions",
+    "description": "理解 y=kx+b（k≠0）的图像、斜率和截距。",
+    "learning_objectives": [
+      "理解 y=kx+b（k≠0）的图像、斜率和截距。"
+    ],
+    "mastery_evidence": [
+      "能独立回答：y=−2x+3 随 x 增大如何变化？",
+      "能说明理由，并识别这一误区：k 的正负决定增减趋势，不是 b。"
+    ],
+    "common_misconceptions": [
+      "k 的正负决定增减趋势，不是 b。"
+    ],
+    "assessment_prompts": [
+      {
+        "question": "y=−2x+3 随 x 增大如何变化？",
+        "answer": "y 随 x 增大而减小。"
+      }
+    ],
+    "difficulty": 2,
+    "curriculum_refs": [
+      "cn-math-2022-domain-number_algebra"
+    ],
+    "source_refs": [
+      "original-demo-2026"
+    ],
+    "review_status": "demo-draft",
+    "reviewed_by": [],
+    "version": "0.1.0",
+    "updated_at": "2026-10-12",
+    "x": 415,
+    "y": 670,
+    "importance": 2
+  },
+  {
+    "id": "quadratic-equation",
+    "name_zh": "一元二次方程",
+    "name_en": "Quadratic equations",
+    "grade": 9,
+    "semester": 1,
+    "domain": "number_algebra",
+    "cluster": "number_algebra",
+    "description": "用适当方法求解 ax²+bx+c=0（a≠0）。",
+    "learning_objectives": [
+      "用适当方法求解 ax²+bx+c=0（a≠0）。"
+    ],
+    "mastery_evidence": [
+      "能独立回答：解 x²−5x+6=0。",
+      "能说明理由，并识别这一误区：除以含未知数的式子可能丢失零值解。"
+    ],
+    "common_misconceptions": [
+      "除以含未知数的式子可能丢失零值解。"
+    ],
+    "assessment_prompts": [
+      {
+        "question": "解 x²−5x+6=0。",
+        "answer": "x=2 或 x=3"
+      }
+    ],
+    "difficulty": 3,
+    "curriculum_refs": [
+      "cn-math-2022-domain-number_algebra"
+    ],
+    "source_refs": [
+      "original-demo-2026"
+    ],
+    "review_status": "demo-draft",
+    "reviewed_by": [],
+    "version": "0.1.0",
+    "updated_at": "2026-10-12",
+    "x": 220,
+    "y": 650,
+    "importance": 2
+  },
+  {
+    "id": "inverse-function",
+    "name_zh": "反比例函数",
+    "name_en": "Inverse functions",
+    "grade": 9,
+    "semester": 1,
+    "domain": "number_algebra",
+    "cluster": "functions",
+    "description": "理解 y=k/x（k≠0）中乘积不变的关系。",
+    "learning_objectives": [
+      "理解 y=k/x（k≠0）中乘积不变的关系。"
+    ],
+    "mastery_evidence": [
+      "能独立回答：y=6/x 中 x=3 时 y 是多少？",
+      "能说明理由，并识别这一误区：自变量 x 不能取零。"
+    ],
+    "common_misconceptions": [
+      "自变量 x 不能取零。"
+    ],
+    "assessment_prompts": [
+      {
+        "question": "y=6/x 中 x=3 时 y 是多少？",
+        "answer": "2"
+      }
+    ],
+    "difficulty": 3,
+    "curriculum_refs": [
+      "cn-math-2022-domain-number_algebra"
+    ],
+    "source_refs": [
+      "original-demo-2026"
+    ],
+    "review_status": "demo-draft",
+    "reviewed_by": [],
+    "version": "0.1.0",
+    "updated_at": "2026-10-12",
+    "x": 540,
+    "y": 745,
+    "importance": 1
+  },
+  {
+    "id": "quadratic-function",
+    "name_zh": "二次函数",
+    "name_en": "Quadratic functions",
+    "grade": 9,
+    "semester": 1,
+    "domain": "number_algebra",
+    "cluster": "functions",
+    "description": "理解 y=ax²+bx+c（a≠0）的图像、顶点与变化规律。",
+    "learning_objectives": [
+      "理解 y=ax²+bx+c（a≠0）的图像、顶点与变化规律。"
+    ],
+    "mastery_evidence": [
+      "能独立回答：y=(x−2)²−1 的顶点坐标是什么？",
+      "能说明理由，并识别这一误区：a 决定开口方向；顶点横坐标不是简单的 b。"
+    ],
+    "common_misconceptions": [
+      "a 决定开口方向；顶点横坐标不是简单的 b。"
+    ],
+    "assessment_prompts": [
+      {
+        "question": "y=(x−2)²−1 的顶点坐标是什么？",
+        "answer": "(2,−1)"
+      }
+    ],
+    "difficulty": 3,
+    "curriculum_refs": [
+      "cn-math-2022-domain-number_algebra"
+    ],
+    "source_refs": [
+      "original-demo-2026"
+    ],
+    "review_status": "demo-draft",
+    "reviewed_by": [],
+    "version": "0.1.0",
+    "updated_at": "2026-10-12",
+    "x": 345,
+    "y": 790,
+    "importance": 2
+  },
+  {
+    "id": "angles",
+    "name_zh": "相交线与平行线",
+    "name_en": "Lines and angles",
+    "grade": 7,
+    "semester": 1,
+    "domain": "geometry",
+    "cluster": "geometry",
+    "description": "根据角的关系判定或应用两直线平行。",
+    "learning_objectives": [
+      "根据角的关系判定或应用两直线平行。"
+    ],
+    "mastery_evidence": [
+      "能独立回答：两条平行线被截，同位角有什么关系？",
+      "能说明理由，并识别这一误区：同位角相等需要平行条件。"
+    ],
+    "common_misconceptions": [
+      "同位角相等需要平行条件。"
+    ],
+    "assessment_prompts": [
+      {
+        "question": "两条平行线被截，同位角有什么关系？",
+        "answer": "相等"
+      }
+    ],
+    "difficulty": 1,
+    "curriculum_refs": [
+      "cn-math-2022-domain-geometry"
+    ],
+    "source_refs": [
+      "original-demo-2026"
+    ],
+    "review_status": "demo-draft",
+    "reviewed_by": [],
+    "version": "0.1.0",
+    "updated_at": "2026-10-12",
+    "x": 705,
+    "y": 110,
+    "importance": 1
+  },
+  {
+    "id": "triangle",
+    "name_zh": "三角形",
+    "name_en": "Triangles",
+    "grade": 7,
+    "semester": 1,
+    "domain": "geometry",
+    "cluster": "geometry",
+    "description": "理解三角形的边、角及其基本关系。",
+    "learning_objectives": [
+      "理解三角形的边、角及其基本关系。"
+    ],
+    "mastery_evidence": [
+      "能独立回答：三角形两角为 50° 和 60°，第三角是多少？",
+      "能说明理由，并识别这一误区：三条线段成三角形须满足两边和大于第三边。"
+    ],
+    "common_misconceptions": [
+      "三条线段成三角形须满足两边和大于第三边。"
+    ],
+    "assessment_prompts": [
+      {
+        "question": "三角形两角为 50° 和 60°，第三角是多少？",
+        "answer": "70°"
+      }
+    ],
+    "difficulty": 1,
+    "curriculum_refs": [
+      "cn-math-2022-domain-geometry"
+    ],
+    "source_refs": [
+      "original-demo-2026"
+    ],
+    "review_status": "demo-draft",
+    "reviewed_by": [],
+    "version": "0.1.0",
+    "updated_at": "2026-10-12",
+    "x": 690,
+    "y": 255,
+    "importance": 2
+  },
+  {
+    "id": "congruence",
+    "name_zh": "全等三角形",
+    "name_en": "Congruent triangles",
+    "grade": 8,
+    "semester": 1,
+    "domain": "geometry",
+    "cluster": "geometry",
+    "description": "利用全等判定建立对应边和角的相等关系。",
+    "learning_objectives": [
+      "利用全等判定建立对应边和角的相等关系。"
+    ],
+    "mastery_evidence": [
+      "能独立回答：三个对应角相等能判定全等吗？",
+      "能说明理由，并识别这一误区：AAA 不是全等判定条件。"
+    ],
+    "common_misconceptions": [
+      "AAA 不是全等判定条件。"
+    ],
+    "assessment_prompts": [
+      {
+        "question": "三个对应角相等能判定全等吗？",
+        "answer": "不能，只能判定相似。"
+      }
+    ],
+    "difficulty": 2,
+    "curriculum_refs": [
+      "cn-math-2022-domain-geometry"
+    ],
+    "source_refs": [
+      "original-demo-2026"
+    ],
+    "review_status": "demo-draft",
+    "reviewed_by": [],
+    "version": "0.1.0",
+    "updated_at": "2026-10-12",
+    "x": 630,
+    "y": 385,
+    "importance": 1
+  },
+  {
+    "id": "pythagoras",
+    "name_zh": "勾股定理",
+    "name_en": "Pythagorean theorem",
+    "grade": 8,
+    "semester": 1,
+    "domain": "geometry",
+    "cluster": "geometry",
+    "description": "在直角三角形中连接三边的平方关系。",
+    "learning_objectives": [
+      "在直角三角形中连接三边的平方关系。"
+    ],
+    "mastery_evidence": [
+      "能独立回答：直角边为 3、4，斜边是多少？",
+      "能说明理由，并识别这一误区：a²+b²=c² 中 c 必须是斜边。"
+    ],
+    "common_misconceptions": [
+      "a²+b²=c² 中 c 必须是斜边。"
+    ],
+    "assessment_prompts": [
+      {
+        "question": "直角边为 3、4，斜边是多少？",
+        "answer": "5"
+      }
+    ],
+    "difficulty": 2,
+    "curriculum_refs": [
+      "cn-math-2022-domain-geometry"
+    ],
+    "source_refs": [
+      "original-demo-2026"
+    ],
+    "review_status": "demo-draft",
+    "reviewed_by": [],
+    "version": "0.1.0",
+    "updated_at": "2026-10-12",
+    "x": 760,
+    "y": 435,
+    "importance": 2
+  },
+  {
+    "id": "parallelogram",
+    "name_zh": "平行四边形",
+    "name_en": "Parallelograms",
+    "grade": 8,
+    "semester": 1,
+    "domain": "geometry",
+    "cluster": "geometry",
+    "description": "通过平行和全等关系理解平行四边形性质。",
+    "learning_objectives": [
+      "通过平行和全等关系理解平行四边形性质。"
+    ],
+    "mastery_evidence": [
+      "能独立回答：平行四边形对角线有什么关系？",
+      "能说明理由，并识别这一误区：平行四边形对角线不一定相等。"
+    ],
+    "common_misconceptions": [
+      "平行四边形对角线不一定相等。"
+    ],
+    "assessment_prompts": [
+      {
+        "question": "平行四边形对角线有什么关系？",
+        "answer": "互相平分"
+      }
+    ],
+    "difficulty": 2,
+    "curriculum_refs": [
+      "cn-math-2022-domain-geometry"
+    ],
+    "source_refs": [
+      "original-demo-2026"
+    ],
+    "review_status": "demo-draft",
+    "reviewed_by": [],
+    "version": "0.1.0",
+    "updated_at": "2026-10-12",
+    "x": 665,
+    "y": 530,
+    "importance": 1
+  },
+  {
+    "id": "similarity",
+    "name_zh": "相似三角形",
+    "name_en": "Similar triangles",
+    "grade": 9,
+    "semester": 1,
+    "domain": "geometry",
+    "cluster": "geometry",
+    "description": "利用对应角相等与对应边成比例解决问题。",
+    "learning_objectives": [
+      "利用对应角相等与对应边成比例解决问题。"
+    ],
+    "mastery_evidence": [
+      "能独立回答：相似比为 2，面积比是多少？",
+      "能说明理由，并识别这一误区：面积比是相似比的平方。"
+    ],
+    "common_misconceptions": [
+      "面积比是相似比的平方。"
+    ],
+    "assessment_prompts": [
+      {
+        "question": "相似比为 2，面积比是多少？",
+        "answer": "4"
+      }
+    ],
+    "difficulty": 3,
+    "curriculum_refs": [
+      "cn-math-2022-domain-geometry"
+    ],
+    "source_refs": [
+      "original-demo-2026"
+    ],
+    "review_status": "demo-draft",
+    "reviewed_by": [],
+    "version": "0.1.0",
+    "updated_at": "2026-10-12",
+    "x": 720,
+    "y": 660,
+    "importance": 2
+  },
+  {
+    "id": "circle",
+    "name_zh": "圆",
+    "name_en": "Circles",
+    "grade": 9,
+    "semester": 1,
+    "domain": "geometry",
+    "cluster": "geometry",
+    "description": "理解圆的基本元素以及圆周角与圆心角的关系。",
+    "learning_objectives": [
+      "理解圆的基本元素以及圆周角与圆心角的关系。"
+    ],
+    "mastery_evidence": [
+      "能独立回答：同弧所对圆心角为 80°，圆周角是多少？",
+      "能说明理由，并识别这一误区：圆周角定理需要对应同弧条件。"
+    ],
+    "common_misconceptions": [
+      "圆周角定理需要对应同弧条件。"
+    ],
+    "assessment_prompts": [
+      {
+        "question": "同弧所对圆心角为 80°，圆周角是多少？",
+        "answer": "40°"
+      }
+    ],
+    "difficulty": 3,
+    "curriculum_refs": [
+      "cn-math-2022-domain-geometry"
+    ],
+    "source_refs": [
+      "original-demo-2026"
+    ],
+    "review_status": "demo-draft",
+    "reviewed_by": [],
+    "version": "0.1.0",
+    "updated_at": "2026-10-12",
+    "x": 650,
+    "y": 775,
+    "importance": 1
+  },
+  {
+    "id": "trigonometry",
+    "name_zh": "锐角三角函数",
+    "name_en": "Trigonometric ratios",
+    "grade": 9,
+    "semester": 1,
+    "domain": "geometry",
+    "cluster": "geometry",
+    "description": "用直角三角形边长比刻画锐角。",
+    "learning_objectives": [
+      "用直角三角形边长比刻画锐角。"
+    ],
+    "mastery_evidence": [
+      "能独立回答：对边为 3、斜边为 5，sin A 等于多少？",
+      "能说明理由，并识别这一误区：正弦的分母是斜边，不是邻边。"
+    ],
+    "common_misconceptions": [
+      "正弦的分母是斜边，不是邻边。"
+    ],
+    "assessment_prompts": [
+      {
+        "question": "对边为 3、斜边为 5，sin A 等于多少？",
+        "answer": "3/5"
+      }
+    ],
+    "difficulty": 3,
+    "curriculum_refs": [
+      "cn-math-2022-domain-geometry"
+    ],
+    "source_refs": [
+      "original-demo-2026"
+    ],
+    "review_status": "demo-draft",
+    "reviewed_by": [],
+    "version": "0.1.0",
+    "updated_at": "2026-10-12",
+    "x": 805,
+    "y": 820,
+    "importance": 1
+  },
+  {
+    "id": "data",
+    "name_zh": "数据收集",
+    "name_en": "Data collection",
+    "grade": 7,
+    "semester": 1,
+    "domain": "statistics",
+    "cluster": "statistics",
+    "description": "围绕问题收集数据，区分总体与样本。",
+    "learning_objectives": [
+      "围绕问题收集数据，区分总体与样本。"
+    ],
+    "mastery_evidence": [
+      "能独立回答：只问篮球队成员最喜欢什么运动能代表全校吗？",
+      "能说明理由，并识别这一误区：样本数量大不保证有代表性。"
+    ],
+    "common_misconceptions": [
+      "样本数量大不保证有代表性。"
+    ],
+    "assessment_prompts": [
+      {
+        "question": "只问篮球队成员最喜欢什么运动能代表全校吗？",
+        "answer": "不能，样本有明显偏差。"
+      }
+    ],
+    "difficulty": 1,
+    "curriculum_refs": [
+      "cn-math-2022-domain-statistics"
+    ],
+    "source_refs": [
+      "original-demo-2026"
+    ],
+    "review_status": "demo-draft",
+    "reviewed_by": [],
+    "version": "0.1.0",
+    "updated_at": "2026-10-12",
+    "x": 925,
+    "y": 165,
+    "importance": 2
+  },
+  {
+    "id": "mean",
+    "name_zh": "平均数",
+    "name_en": "Mean",
+    "grade": 8,
+    "semester": 1,
+    "domain": "statistics",
+    "cluster": "statistics",
+    "description": "用总和除以个数描述数据的集中趋势。",
+    "learning_objectives": [
+      "用总和除以个数描述数据的集中趋势。"
+    ],
+    "mastery_evidence": [
+      "能独立回答：2、3、7 的平均数是多少？",
+      "能说明理由，并识别这一误区：平均数容易受极端值影响。"
+    ],
+    "common_misconceptions": [
+      "平均数容易受极端值影响。"
+    ],
+    "assessment_prompts": [
+      {
+        "question": "2、3、7 的平均数是多少？",
+        "answer": "4"
+      }
+    ],
+    "difficulty": 2,
+    "curriculum_refs": [
+      "cn-math-2022-domain-statistics"
+    ],
+    "source_refs": [
+      "original-demo-2026"
+    ],
+    "review_status": "demo-draft",
+    "reviewed_by": [],
+    "version": "0.1.0",
+    "updated_at": "2026-10-12",
+    "x": 875,
+    "y": 345,
+    "importance": 1
+  },
+  {
+    "id": "median",
+    "name_zh": "中位数",
+    "name_en": "Median",
+    "grade": 8,
+    "semester": 1,
+    "domain": "statistics",
+    "cluster": "statistics",
+    "description": "按序排列数据并找到中间位置。",
+    "learning_objectives": [
+      "按序排列数据并找到中间位置。"
+    ],
+    "mastery_evidence": [
+      "能独立回答：1、9、3 的中位数是多少？",
+      "能说明理由，并识别这一误区：找中位数前必须先排序。"
+    ],
+    "common_misconceptions": [
+      "找中位数前必须先排序。"
+    ],
+    "assessment_prompts": [
+      {
+        "question": "1、9、3 的中位数是多少？",
+        "answer": "3"
+      }
+    ],
+    "difficulty": 2,
+    "curriculum_refs": [
+      "cn-math-2022-domain-statistics"
+    ],
+    "source_refs": [
+      "original-demo-2026"
+    ],
+    "review_status": "demo-draft",
+    "reviewed_by": [],
+    "version": "0.1.0",
+    "updated_at": "2026-10-12",
+    "x": 1000,
+    "y": 395,
+    "importance": 1
+  },
+  {
+    "id": "distribution",
+    "name_zh": "数据分布",
+    "name_en": "Data distributions",
+    "grade": 8,
+    "semester": 1,
+    "domain": "statistics",
+    "cluster": "statistics",
+    "description": "结合图表描述数据的集中、离散与分布形态。",
+    "learning_objectives": [
+      "结合图表描述数据的集中、离散与分布形态。"
+    ],
+    "mastery_evidence": [
+      "能独立回答：两组数据平均数相同，波动一定相同吗？",
+      "能说明理由，并识别这一误区：平均数相同不意味着分布相同。"
+    ],
+    "common_misconceptions": [
+      "平均数相同不意味着分布相同。"
+    ],
+    "assessment_prompts": [
+      {
+        "question": "两组数据平均数相同，波动一定相同吗？",
+        "answer": "不一定，还要比较离散程度。"
+      }
+    ],
+    "difficulty": 2,
+    "curriculum_refs": [
+      "cn-math-2022-domain-statistics"
+    ],
+    "source_refs": [
+      "original-demo-2026"
+    ],
+    "review_status": "demo-draft",
+    "reviewed_by": [],
+    "version": "0.1.0",
+    "updated_at": "2026-10-12",
+    "x": 925,
+    "y": 550,
+    "importance": 1
+  },
+  {
+    "id": "probability",
+    "name_zh": "概率",
+    "name_en": "Probability",
+    "grade": 9,
+    "semester": 1,
+    "domain": "statistics",
+    "cluster": "statistics",
+    "description": "在等可能的有限结果中用比例计算概率。",
+    "learning_objectives": [
+      "在等可能的有限结果中用比例计算概率。"
+    ],
+    "mastery_evidence": [
+      "能独立回答：掷一枚均匀骰子，出现偶数的概率是多少？",
+      "能说明理由，并识别这一误区：只有等可能结果才能直接用数量比计算。"
+    ],
+    "common_misconceptions": [
+      "只有等可能结果才能直接用数量比计算。"
+    ],
+    "assessment_prompts": [
+      {
+        "question": "掷一枚均匀骰子，出现偶数的概率是多少？",
+        "answer": "1/2"
+      }
+    ],
+    "difficulty": 3,
+    "curriculum_refs": [
+      "cn-math-2022-domain-statistics"
+    ],
+    "source_refs": [
+      "original-demo-2026"
+    ],
+    "review_status": "demo-draft",
+    "reviewed_by": [],
+    "version": "0.1.0",
+    "updated_at": "2026-10-12",
+    "x": 945,
+    "y": 730,
+    "importance": 2
+  },
+  {
+    "id": "modeling",
+    "name_zh": "方程建模",
+    "name_en": "Equation modeling",
+    "grade": 8,
+    "semester": 1,
+    "domain": "practice",
+    "cluster": "practice",
+    "description": "从实际问题中找出等量关系并建立方程。",
+    "learning_objectives": [
+      "从实际问题中找出等量关系并建立方程。"
+    ],
+    "mastery_evidence": [
+      "能独立回答：每本书 x 元，3 本共 24 元，列方程。",
+      "能说明理由，并识别这一误区：计算结果还要回到情境检查。"
+    ],
+    "common_misconceptions": [
+      "计算结果还要回到情境检查。"
+    ],
+    "assessment_prompts": [
+      {
+        "question": "每本书 x 元，3 本共 24 元，列方程。",
+        "answer": "3x=24"
+      }
+    ],
+    "difficulty": 2,
+    "curriculum_refs": [
+      "cn-math-2022-domain-practice"
+    ],
+    "source_refs": [
+      "original-demo-2026"
+    ],
+    "review_status": "demo-draft",
+    "reviewed_by": [],
+    "version": "0.1.0",
+    "updated_at": "2026-10-12",
+    "x": 1100,
+    "y": 485,
+    "importance": 1
+  },
+  {
+    "id": "optimization",
+    "name_zh": "最值问题",
+    "name_en": "Optimization",
+    "grade": 9,
+    "semester": 1,
+    "domain": "practice",
+    "cluster": "practice",
+    "description": "借助二次函数分析实际情境中的最大值或最小值。",
+    "learning_objectives": [
+      "借助二次函数分析实际情境中的最大值或最小值。"
+    ],
+    "mastery_evidence": [
+      "能独立回答：y=−(x−3)²+9 的最大值是多少？",
+      "能说明理由，并识别这一误区：实际问题的定义域可能限制顶点的使用。"
+    ],
+    "common_misconceptions": [
+      "实际问题的定义域可能限制顶点的使用。"
+    ],
+    "assessment_prompts": [
+      {
+        "question": "y=−(x−3)²+9 的最大值是多少？",
+        "answer": "9，在 x=3 时取得。"
+      }
+    ],
+    "difficulty": 3,
+    "curriculum_refs": [
+      "cn-math-2022-domain-practice"
+    ],
+    "source_refs": [
+      "original-demo-2026"
+    ],
+    "review_status": "demo-draft",
+    "reviewed_by": [],
+    "version": "0.1.0",
+    "updated_at": "2026-10-12",
+    "x": 1080,
+    "y": 865,
+    "importance": 1
+  },
+  {
+    "id": "survey",
+    "name_zh": "统计调查",
+    "name_en": "Statistical inquiry",
+    "grade": 9,
+    "semester": 1,
+    "domain": "practice",
+    "cluster": "practice",
+    "description": "设计抽样、整理数据并解释调查结论。",
+    "learning_objectives": [
+      "设计抽样、整理数据并解释调查结论。"
+    ],
+    "mastery_evidence": [
+      "能独立回答：调查年级阅读量时怎样避免只问身边朋友？",
+      "能说明理由，并识别这一误区：相关关系不自动表示因果关系。"
+    ],
+    "common_misconceptions": [
+      "相关关系不自动表示因果关系。"
+    ],
+    "assessment_prompts": [
+      {
+        "question": "调查年级阅读量时怎样避免只问身边朋友？",
+        "answer": "可按班级分层后随机抽样。"
+      }
+    ],
+    "difficulty": 3,
+    "curriculum_refs": [
+      "cn-math-2022-domain-practice"
+    ],
+    "source_refs": [
+      "original-demo-2026"
+    ],
+    "review_status": "demo-draft",
+    "reviewed_by": [],
+    "version": "0.1.0",
+    "updated_at": "2026-10-12",
+    "x": 1120,
+    "y": 655,
+    "importance": 1
+  }
+]

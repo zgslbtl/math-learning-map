@@ -1,0 +1,26 @@
+[
+  {
+    "id": "cn-math-2022-domain-number_algebra",
+    "label": "义务教育数学课程标准（2022年版）· 数与代数",
+    "status": "candidate",
+    "note": "领域级参考，尚未逐条对齐课标；年级与学期为演示安排，不代表统一教材进度。"
+  },
+  {
+    "id": "cn-math-2022-domain-geometry",
+    "label": "义务教育数学课程标准（2022年版）· 图形与几何",
+    "status": "candidate",
+    "note": "领域级参考，尚未逐条对齐课标；年级与学期为演示安排，不代表统一教材进度。"
+  },
+  {
+    "id": "cn-math-2022-domain-statistics",
+    "label": "义务教育数学课程标准（2022年版）· 统计与概率",
+    "status": "candidate",
+    "note": "领域级参考，尚未逐条对齐课标；年级与学期为演示安排，不代表统一教材进度。"
+  },
+  {
+    "id": "cn-math-2022-domain-practice",
+    "label": "义务教育数学课程标准（2022年版）· 综合与实践",
+    "status": "candidate",
+    "note": "领域级参考，尚未逐条对齐课标；年级与学期为演示安排，不代表统一教材进度。"
+  }
+]
