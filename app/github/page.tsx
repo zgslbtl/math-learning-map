@@ -12,17 +12,17 @@ export default function Github() {
         <span className="eyebrow">OPEN SOURCE / REPOSITORY</span>
         <h1>开放，从可检查开始。</h1>
         <p className="document-lead">
-          源代码、演示数据、JSON Schema 和研究方法文档已包含在本地项目中。公共
-          GitHub 仓库尚未配置。
+          源代码、演示数据、JSON Schema 和研究方法文档已保存在 GitHub 私有仓库中。
+          获得访问权限的协作者可以查看和提出修改。
         </p>
         <section>
-          <h2>发布后连接仓库</h2>
+          <h2>访问项目仓库</h2>
           <p>
-            维护者创建并推送仓库后，在部署环境设置{" "}
-            <code>NEXT_PUBLIC_GITHUB_URL</code>{" "}
-            为实际仓库地址，再重新构建。这一入口将直接跳转到该仓库。
+            <a href="https://github.com/zgslbtl/math-learning-map">
+              打开 Math Learning Map 仓库
+            </a>
+            。仓库仅对受邀成员开放；公开的学习地图可直接在本站浏览。
           </p>
-          <p>没有使用虚构的仓库链接，也没有自动创建远程仓库。</p>
         </section>
       </main>
       <Footer />
