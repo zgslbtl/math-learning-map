@@ -66,8 +66,8 @@ export default function GraphCanvas({
       ? diagnosticIds
       : [
           selected,
-          ...traverse(selected, "in", edges),
-          ...traverse(selected, "out", edges),
+          ...(trace !== "out" ? traverse(selected, "in", edges) : []),
+          ...(trace !== "in" ? traverse(selected, "out", edges) : []),
         ];
     const nodes = ids.map((id) => byId[id]).filter(Boolean);
     const xs = nodes.map((t) => t.x),
@@ -80,7 +80,7 @@ export default function GraphCanvas({
       w,
       h,
     });
-  }, [selected, diagnosticIds, edges, animate]);
+  }, [selected, diagnosticIds, edges, trace, animate]);
   useEffect(() => () => cancelAnimationFrame(frame.current), []);
   const ancestors = new Set(selected ? traverse(selected, "in", edges) : []),
     descendants = new Set(selected ? traverse(selected, "out", edges) : []);
@@ -172,6 +172,28 @@ export default function GraphCanvas({
           height="5000"
           fill="url(#dots)"
         />
+        {!selected &&
+          domains.map((domain) => {
+            const members = topics.filter(
+              (topic) => topic.domain === domain.id,
+            );
+            const cx =
+              members.reduce((sum, topic) => sum + topic.x, 0) / members.length;
+            const cy =
+              members.reduce((sum, topic) => sum + topic.y, 0) / members.length;
+            return (
+              <ellipse
+                key={domain.id}
+                className="domain-atmosphere"
+                cx={cx}
+                cy={cy}
+                rx={domain.id === "number_algebra" ? 240 : 185}
+                ry={domain.id === "number_algebra" ? 400 : 270}
+                fill={domain.color}
+                opacity=".045"
+              />
+            );
+          })}
         {!selected && (
           <g
             className="domain-labels"
@@ -213,8 +235,8 @@ export default function GraphCanvas({
                     onEdge(e);
                   }
                 }}
-                className="graph-edge"
-                opacity={isActive ? (selected ? 0.8 : 0.5) : 0.09}
+                className={`graph-edge ${isActive ? "is-active" : ""} relation-${e.relation_type}`}
+                opacity={isActive ? (selected ? 0.92 : 0.55) : 0.065}
               >
                 <path d={d} fill="none" stroke="transparent" strokeWidth="18" />
                 <path
@@ -223,7 +245,13 @@ export default function GraphCanvas({
                   stroke={
                     e.review_status === "candidate" ? "#887397" : "#988570"
                   }
-                  strokeWidth={selected && isActive ? 2 : 1.1}
+                  strokeWidth={
+                    selected && isActive
+                      ? e.relation_type === "hard_prerequisite"
+                        ? 2.6
+                        : 1.8
+                      : 1.25
+                  }
                   strokeDasharray={
                     e.relation_type === "supporting"
                       ? "6 5"
@@ -289,14 +317,14 @@ export default function GraphCanvas({
                     <circle
                       cx={t.x}
                       cy={t.y}
-                      r="31"
+                      r="36"
                       fill={color}
-                      opacity=".1"
+                      opacity=".12"
                     />
                     <circle
                       cx={t.x}
                       cy={t.y}
-                      r="23"
+                      r="26"
                       fill="none"
                       stroke={color}
                       strokeWidth="1"
@@ -306,7 +334,7 @@ export default function GraphCanvas({
                 <circle
                   cx={t.x}
                   cy={t.y}
-                  r={chosen ? 12 : t.importance === 2 ? 7 : 5}
+                  r={chosen ? 13 : t.importance === 2 ? 9 : 6}
                   fill={color}
                   stroke="#f5f3ee"
                   strokeWidth="2"
@@ -335,7 +363,7 @@ export default function GraphCanvas({
       {!visibleIds.size && (
         <div className="graph-empty">
           <h3>这个范围内还没有知识点</h3>
-          <p>调整筛选，或关闭“仅看已审核”查看演示数据。</p>
+          <p>调整筛选条件，查看其他知识范围。</p>
         </div>
       )}
       <div className="graph-controls">

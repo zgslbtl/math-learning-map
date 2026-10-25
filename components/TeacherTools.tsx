@@ -55,7 +55,7 @@ export default function TeacherTools({
       c.font = "26px sans-serif";
       c.fillText(`${byId[id].name_zh} · 教学路径 / Math Learning Map`, 50, 45);
       c.font = "16px sans-serif";
-      c.fillText("演示数据 · 待人工审核 · OPEN LAB 001", 50, 1300);
+      c.fillText("MATH LEARNING MAP · OPEN LAB 001", 50, 1300);
       URL.revokeObjectURL(url);
       const a = document.createElement("a");
       a.download = `${id}-teaching-path.png`;

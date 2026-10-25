@@ -18,8 +18,8 @@ export const relationLabels = {
   application: "应用延伸",
 };
 export const statusLabels = {
-  "demo-draft": "演示草稿 · 待审核",
-  candidate: "候选关系",
+  "demo-draft": "开放修订",
+  candidate: "待讨论关系",
   "researcher-reviewed": "研究者已审核",
   "teacher-reviewed": "教师已审核",
   verified: "已验证",

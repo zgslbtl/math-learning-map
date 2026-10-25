@@ -71,32 +71,34 @@ export default function FilterPanel({ s }: { s: ExplorerState }) {
           </label>
         ))}
       </fieldset>
-      <fieldset>
-        <legend>
-          数据审核 <small>REVIEW</small>
-        </legend>
-        <label className="check-row">
-          <input
-            type="checkbox"
-            checked={s.strict}
-            onChange={(e) => s.setStrict(e.target.checked)}
-          />
-          仅看已审核
-        </label>
-        {s.mode === "teacher" && (
+      {s.mode === "teacher" && (
+        <fieldset>
+          <legend>
+            数据审核 <small>REVIEW</small>
+          </legend>
           <label className="check-row">
             <input
               type="checkbox"
-              checked={s.candidate}
-              onChange={(e) => s.setCandidate(e.target.checked)}
+              checked={s.strict}
+              onChange={(e) => s.setStrict(e.target.checked)}
             />
-            显示候选关系
+            仅看已审核
           </label>
-        )}
-        <p className="filter-note">
-          当前为演示数据，尚未经过研究者或教师审核。
-        </p>
-      </fieldset>
+          {s.mode === "teacher" && (
+            <label className="check-row">
+              <input
+                type="checkbox"
+                checked={s.candidate}
+                onChange={(e) => s.setCandidate(e.target.checked)}
+              />
+              显示候选关系
+            </label>
+          )}
+          <p className="filter-note">
+            已审校视图只显示有明确审校记录的条目；当前尚无此类条目。
+          </p>
+        </fieldset>
+      )}
       <div className="filter-bottom">
         <span>一张持续生长的地图。</span>
         <a href="/methodology">如何构建？ ↗</a>

@@ -58,7 +58,7 @@ export default function FeedbackForm() {
         />
       </label>
       <button type="submit" className="button dark">
-        下载反馈草稿 ↗
+        下载反馈内容 ↗
       </button>
       <p role="status" className="form-status">
         {status}

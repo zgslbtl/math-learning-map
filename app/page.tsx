@@ -1,66 +1,13 @@
 import Link from "next/link";
 import { Header, Footer } from "@/components/Brand";
 import StoryGraph from "@/components/StoryGraph";
+import HeroLanding from "@/components/HeroLanding";
 export default function Home() {
   return (
     <>
       <Header />
       <main id="main">
-        <section className="hero">
-          <div className="hero-topline">
-            <span className="eyebrow">
-              <i /> OPEN LAB #001
-            </span>
-            <span className="eyebrow">AN OPEN ATLAS OF MATHEMATICS</span>
-          </div>
-          <h1>
-            初中数学，
-            <br />
-            其实是一张
-            <span className="network-word">
-              网
-              <svg viewBox="0 0 150 135" aria-hidden="true">
-                <path d="M 6 120 Q 82 135 143 106" />
-                <circle cx="7" cy="120" r="4" />
-                <circle cx="143" cy="106" r="4" />
-              </svg>
-            </span>
-            。
-          </h1>
-          <div className="hero-bottom">
-            <div>
-              <p className="english-headline">Math is a network, not a list.</p>
-              <p className="hero-description">
-                你现在学习的每一个知识，
-                <br />
-                都来自过去，也通向未来。
-              </p>
-              <div className="hero-actions">
-                <Link className="button dark" href="/map">
-                  开始探索数学地图 <span>↗</span>
-                </Link>
-                <Link className="text-link" href="/map?mode=teacher">
-                  我是教师 ↗
-                </Link>
-              </div>
-            </div>
-            <div className="hero-note">
-              <span>01 — 连接，比目录更重要</span>
-              <p>
-                不只是知道学什么。
-                <br />
-                也理解为什么，和下一步。
-              </p>
-              <span className="scroll-hint">
-                向下探索 <span>↓</span>
-              </span>
-            </div>
-          </div>
-          <div className="hero-ruler">
-            <span>初中数学知识地图 / MATH LEARNING MAP</span>
-            <span>36 个知识点 · 4 个领域 · 持续生长中</span>
-          </div>
-        </section>
+        <HeroLanding />
         <section className="story section-pad">
           <div className="story-copy">
             <span className="eyebrow">01 / FOLLOW THE CONNECTIONS</span>
@@ -76,7 +23,10 @@ export default function Home() {
               <br />
               你可能会发现，一块更早的拼图还没有拼好。
             </p>
-            <Link href="/concept/quadratic-function" className="text-link">
+            <Link
+              href="/map?focus=quadratic-function&path=in"
+              className="text-link"
+            >
               从二次函数开始，向前追溯 ↗
             </Link>
           </div>
@@ -107,7 +57,7 @@ export default function Home() {
               ["03", "概率", "Probability", "probability", "green"],
             ].map(([n, z, e, id, c]) => (
               <Link
-                href={`/concept/${id}`}
+                href={`/map?focus=${id}`}
                 key={id}
                 className={`index-item ${c}`}
               >
@@ -133,7 +83,10 @@ export default function Home() {
             <p>
               不必重学整章。先看前置知识，做一次简短自查，找到一个具体的复习起点。
             </p>
-            <Link className="text-link" href="/concept/quadratic-function">
+            <Link
+              className="text-link"
+              href="/map?focus=quadratic-function&path=in"
+            >
               试试知识自查 ↗
             </Link>
           </div>
@@ -165,9 +118,7 @@ export default function Home() {
               而是一张可以共同修订的学习地图。
             </p>
             <p className="muted">
-              当前版本为未经过人工审核的演示原型。
-              <br />
-              关系解释、课程对齐与年级安排均欢迎教师评议。
+              关系解释与学习路径欢迎教师、学生和研究者共同评议。
             </p>
             <Link className="button outline" href="/contribute">
               参与共建 <span>↗</span>

@@ -19,7 +19,15 @@ export default function GraphExplorer({ initialId }: { initialId?: string }) {
     [diagnosis, setDiagnosis] = useState<string | null>(null),
     [diagnosticIds, setDiagnosticIds] = useState<string[] | undefined>(),
     [filtersOpen, setFiltersOpen] = useState(false),
-    [mobileMap, setMobileMap] = useState(false);
+    [mobileMap, setMobileMap] = useState(false),
+    [arriving, setArriving] = useState(false);
+  useEffect(() => {
+    if (sessionStorage.getItem("math-map-entering") !== "1") return;
+    sessionStorage.removeItem("math-map-entering");
+    setArriving(true);
+    const timer = window.setTimeout(() => setArriving(false), 800);
+    return () => window.clearTimeout(timer);
+  }, []);
   useEffect(() => {
     if (panelRef.current) panelRef.current.scrollTop = 0;
   }, [s.selectedNode, edge, diagnosis, s.mode]);
@@ -73,7 +81,7 @@ export default function GraphExplorer({ initialId }: { initialId?: string }) {
   const selected =
     s.selectedNode && visibleIds.has(s.selectedNode) ? s.selectedNode : null;
   return (
-    <div className="explorer">
+    <div className={`explorer ${arriving ? "map-arriving" : ""}`}>
       <header className="explorer-header">
         <Brand />
         <Link href="/" className="back-home">
@@ -141,7 +149,9 @@ export default function GraphExplorer({ initialId }: { initialId?: string }) {
                 <b>{byId[selected].name_zh}</b>
               </>
             )}
-            <span className="demo-badge">DEMO · 待人工审核</span>
+            <span className="map-stage-label">
+              OPEN LAB 001 / KNOWLEDGE ATLAS
+            </span>
           </div>
           {selected && (
             <div className="trace-tabs" aria-label="路径方向">

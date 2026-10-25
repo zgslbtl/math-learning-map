@@ -12,8 +12,8 @@ export default function Github() {
         <span className="eyebrow">OPEN SOURCE / REPOSITORY</span>
         <h1>开放，从可检查开始。</h1>
         <p className="document-lead">
-          源代码、演示数据、JSON Schema 和研究方法文档已保存在 GitHub 私有仓库中。
-          获得访问权限的协作者可以查看和提出修改。
+          源代码、知识数据、JSON Schema 和研究方法文档已保存在 GitHub
+          私有仓库中。 获得访问权限的协作者可以查看和提出修改。
         </p>
         <section>
           <h2>访问项目仓库</h2>

@@ -15,16 +15,15 @@ export default function Contribute() {
         <section>
           <h2>写下你的观察</h2>
           <p>
-            当前原型不设反馈服务器。填写后会下载 Markdown
-            草稿，不会自动发送任何内容。请避免填写学生姓名、成绩或其他个人信息。
+            本站不保存表单内容。填写后会下载 Markdown
+            文件，由你决定如何分享。请避免填写学生姓名、成绩或其他个人信息。
           </p>
           <FeedbackForm />
         </section>
         <section>
           <h2>通过 GitHub 参与</h2>
           <p>
-            仓库包含缺失知识、依赖建议、关系纠错、教师反馈与学生反馈模板。新增关系从
-            Candidate 开始，经研究者和教师审核后才能标为 Verified。
+            仓库包含缺失知识、依赖建议、关系纠错、教师反馈与学生反馈模板。仓库目前对受邀协作者开放；新增关系会保留来源与讨论记录，再进入独立审校流程。
           </p>
           <Link href="/github">查看项目仓库状态 ↗</Link>
         </section>

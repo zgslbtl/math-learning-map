@@ -39,7 +39,7 @@ export function Footer() {
         <Link href="/methodology">构建方法 ↗</Link>
         <Link href="/contribute">参与共建 ↗</Link>
         <Link href="/github">GitHub ↗</Link>
-        <small>OPEN LAB #001 · 2026 · DEMO v0.1</small>
+        <small>OPEN LAB #001 · 2026 · MATH LEARNING MAP</small>
       </div>
     </footer>
   );

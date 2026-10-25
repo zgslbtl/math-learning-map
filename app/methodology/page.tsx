@@ -6,7 +6,7 @@ export default function Methodology() {
     <>
       <Header />
       <main id="main" className="document-page">
-        <span className="eyebrow">METHODOLOGY / VERSION 0.1.0</span>
+        <span className="eyebrow">METHODOLOGY / OPEN LAB #001</span>
         <h1>每一条线，都需要一个理由。</h1>
         <p className="document-lead">
           这是一种开放、持续修订的数学知识关系表达，并非数学结构的唯一答案。
@@ -17,7 +17,7 @@ export default function Methodology() {
             {[
               [
                 "课程参考",
-                "以中国初中数学常见知识与 2022 版义务教育课程标准领域为参考。当前尚未逐条对齐课标，年级与学期安排为演示。",
+                "以中国初中数学常见知识与 2022 版义务教育课程标准领域为参考。年级和学期用于探索导航，不代表统一教学顺序。",
               ],
               [
                 "知识拆解",
@@ -28,13 +28,10 @@ export default function Methodology() {
                 "source → target 表示前置、支持或应用关系。每条关系写明为什么连接。",
               ],
               [
-                "研究者审核 · 待开展",
+                "研究者审校",
                 "核对数学准确性、依赖类型及证据来源，记录审核者与版本。",
               ],
-              [
-                "教师审核 · 待开展",
-                "结合教材、教学经验与学生表现检验关系强度。",
-              ],
+              ["教师审校", "结合教材、教学经验与学生表现检验关系强度。"],
               ["开放修订", "收集可追踪的反馈，修订数据并发布变更记录。"],
             ].map(([h, p], i) => (
               <li key={h}>
@@ -60,16 +57,12 @@ export default function Methodology() {
           </p>
         </section>
         <section>
-          <h2>诚实呈现审核状态</h2>
-          <p>Candidate → Researcher Reviewed → Teacher Reviewed → Verified</p>
+          <h2>关系仍可被质疑和修订</h2>
           <p>
-            当前 36 个节点和 46 条普通关系均为 <code>demo-draft</code>，另有 1
-            条 <code>candidate</code>{" "}
-            关系。没有任何记录已经通过人工审核。学生模式默认显示明确标注的演示内容，候选关系只可在教师模式手动打开。“仅看已审核”目前会显示空图。
+            当前收录的 36 个知识点与多数关系尚无独立审校记录，另有 1
+            条关系保留为待讨论项。地图可以帮助提出问题和比较路径，不能替代教材、教师判断或正式课程对齐。教师模式可按审校记录筛选；在产生记录前，这一视图没有条目。
           </p>
-          <p>
-            正式教学发布前，应将完成真实人工审核的记录连同审核者、依据和日期提交，切换至严格审核展示。
-          </p>
+          <p>后续审校应记录审校者、所依据材料、日期与版本，再更新对应条目。</p>
         </section>
         <section>
           <h2>自查如何工作</h2>
@@ -83,8 +76,7 @@ export default function Methodology() {
         <section>
           <h2>数据、来源与隐私</h2>
           <p>
-            所有演示内容为本项目原创辅助生成，不复制参考项目
-            taxonomy。课标领域对齐为候选；目前没有逐条引用教材或研究论文。没有收集个人信息、发送自查答案或接入分析服务。
+            知识文本和关系由本项目整理，过程中使用了自动化辅助；这些内容尚未经过独立学科审校。未复制参考项目的知识分类。课程标准目前只对齐到领域层级，尚未逐条引用教材或研究论文。本站不收集个人信息，也不发送自查答案或接入分析服务。
           </p>
           <Link href="/contribute">提出关系修订建议 ↗</Link>
         </section>

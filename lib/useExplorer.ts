@@ -22,11 +22,18 @@ export function useExplorer(initialId?: string) {
   useEffect(() => {
     const sync = () => {
       const p = new URLSearchParams(location.search);
-      setMode(p.get("mode") === "teacher" ? "teacher" : "student");
+      const nextMode = p.get("mode") === "teacher" ? "teacher" : "student";
+      setMode(nextMode);
+      if (nextMode === "student") setStrict(false);
       const id = location.pathname.startsWith("/concept/")
         ? location.pathname.split("/")[2]
-        : p.get("topic");
+        : p.get("focus") || p.get("topic");
       setSelectedNode(id && byId[id] ? id : null);
+      setFocusedPath(
+        p.get("path") === "in" || p.get("path") === "out"
+          ? (p.get("path") as "in" | "out")
+          : "both",
+      );
     };
     sync();
     window.addEventListener("popstate", sync);
@@ -45,27 +52,36 @@ export function useExplorer(initialId?: string) {
       setActiveDomains((v) => [...new Set([...v, byId[id].domain])]);
       setActiveGrades((v) => [...new Set([...v, byId[id].grade])]);
     }
-    const url = id ? `/concept/${id}` : "/map";
-    history.pushState(
-      null,
-      "",
-      url + (mode === "teacher" ? "?mode=teacher" : ""),
-    );
+    const params = new URLSearchParams();
+    if (id) params.set("focus", id);
+    if (mode === "teacher") params.set("mode", mode);
+    const url = `/map${params.size ? `?${params.toString()}` : ""}`;
+    history.pushState(null, "", url);
   }
   function switchMode(m: Mode) {
     setMode(m);
-    if (m === "student") setCandidate(false);
+    if (m === "student") {
+      setCandidate(false);
+      setStrict(false);
+    }
     const u = new URL(location.href);
     if (m === "teacher") u.searchParams.set("mode", m);
     else u.searchParams.delete("mode");
     history.replaceState(null, "", u);
+  }
+  function choosePath(path: "both" | "in" | "out") {
+    setFocusedPath(path);
+    const url = new URL(location.href);
+    if (path === "both") url.searchParams.delete("path");
+    else url.searchParams.set("path", path);
+    history.replaceState(null, "", url);
   }
   return {
     selectedNode,
     hoveredNode,
     setHoveredNode,
     focusedPath,
-    setFocusedPath,
+    setFocusedPath: choosePath,
     activeDomains,
     setActiveDomains,
     activeGrades,

@@ -42,7 +42,6 @@ export default function KnowledgeCard({
         <h1>{t.name_zh}</h1>
         <p className="concept-english">{t.name_en}</p>
         <p>{t.description}</p>
-        <span className="draft-label">{statusLabels[t.review_status]}</span>
       </div>
       <div className="relation-section">
         <h3>
@@ -139,22 +138,20 @@ export default function KnowledgeCard({
             <dl className="metadata">
               <dt>课程位置</dt>
               <dd>
-                {t.grade} 年级，第 {t.semester} 学期（演示安排）
+                建议从 {t.grade} 年级、第 {t.semester} 学期开始探索
               </dd>
               <dt>课程对齐</dt>
-              <dd>
-                2022 版课程标准 · {domain.name_zh}；领域级候选，待逐条对齐
-              </dd>
+              <dd>参照 2022 版课程标准 · {domain.name_zh}；具体条目仍需核对</dd>
               <dt>审核</dt>
               <dd>{statusLabels[t.review_status]}</dd>
               <dt>审核人</dt>
               <dd>
                 {t.reviewed_by.length
                   ? t.reviewed_by.join("、")
-                  : "尚无人工审核记录"}
+                  : "尚无独立审校记录"}
               </dd>
               <dt>内容来源</dt>
-              <dd>original-demo-2026 · 原创辅助生成</dd>
+              <dd>本项目原创整理；详情见构建方法</dd>
               <dt>版本</dt>
               <dd>
                 {t.version} / {t.updated_at}

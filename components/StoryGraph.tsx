@@ -57,7 +57,7 @@ export default function StoryGraph() {
           />
         ))}
         {steps.map(([id, label, x, y], i) => (
-          <Link key={id} href={`/concept/${id}`}>
+          <Link key={id} href={`/map?focus=${id}&path=in`}>
             <g
               className="story-node"
               style={{ animationDelay: `${(4 - i) * 0.16}s` }}

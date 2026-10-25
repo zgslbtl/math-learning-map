@@ -39,9 +39,9 @@ export default function RelationshipCard({
           <dt>置信度</dt>
           <dd>{edge.confidence}</dd>
           <dt>依据</dt>
-          <dd>{edge.evidence_basis}（原型判断，未人工验证）</dd>
+          <dd>{edge.evidence_basis}（关系依据可继续讨论）</dd>
           <dt>来源</dt>
-          <dd>{edge.source_refs.join(", ")}</dd>
+          <dd>本项目原创整理；关系理由见上</dd>
         </dl>
       )}
     </section>
