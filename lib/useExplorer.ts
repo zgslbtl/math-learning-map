@@ -27,7 +27,7 @@ export function useExplorer(initialId?: string) {
       if (nextMode === "student") setStrict(false);
       const id = location.pathname.startsWith("/concept/")
         ? location.pathname.split("/")[2]
-        : p.get("focus") || p.get("topic");
+        : p.get("node") || p.get("focus") || p.get("topic");
       setSelectedNode(id && byId[id] ? id : null);
       setFocusedPath(
         p.get("path") === "in" || p.get("path") === "out"

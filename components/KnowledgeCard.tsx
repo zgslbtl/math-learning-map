@@ -27,7 +27,9 @@ export default function KnowledgeCard({
   const previous = edges.filter((e) => e.target === id),
     next = edges.filter((e) => e.source === id);
   return (
-    <article className="knowledge-card">
+    <article
+      className={`knowledge-card ${mode === "teacher" ? "teacher-knowledge" : ""}`}
+    >
       <div className="panel-overline">
         <span>CONCEPT / 知识档案</span>
         <button onClick={onClose} aria-label="关闭知识详情">
@@ -37,12 +39,24 @@ export default function KnowledgeCard({
       <div className="knowledge-heading">
         <div className="concept-tags">
           <span style={{ color: domain.color }}>● {domain.name_zh}</span>
-          <span>{t.grade} 年级 · 示意</span>
+          <span>{t.grade} 年级 · 学习位置</span>
         </div>
         <h1>{t.name_zh}</h1>
+        {mode === "teacher" && (
+          <span className="eyebrow">教师视角 / TEACHING CONTEXT</span>
+        )}
         <p className="concept-english">{t.name_en}</p>
         <p>{t.description}</p>
       </div>
+      {mode === "student" && (
+        <div className="diagnose-cta">
+          <p>感觉还有些地方不太清楚？</p>
+          <button className="button dark" onClick={onDiagnose}>
+            我学不会这个 <ArrowUpRight size={18} />
+          </button>
+          <small>沿着前置关系，找一个复习起点。</small>
+        </div>
+      )}
       <div className="relation-section">
         <h3>
           <span>↳</span> 你需要先会 <small>BUILDS ON</small>
@@ -91,6 +105,16 @@ export default function KnowledgeCard({
           <p className="muted">更多延伸关系，正在等待共同补充。</p>
         )}
       </div>
+      <section className="connection-explanation">
+        <h3>为什么它们相连？</h3>
+        {previous.map((e) => (
+          <button key={e.id} onClick={() => onEdge(e)}>
+            {byId[e.source].name_zh} → {t.name_zh}
+            <span> 查看关系依据 ↗</span>
+          </button>
+        ))}
+        {!previous.length && <p>当前知识范围中没有收录前置关系。</p>}
+      </section>
       <section className="mastery-section">
         <h3>
           怎样算掌握？ <small>MASTERY EVIDENCE</small>
@@ -115,15 +139,7 @@ export default function KnowledgeCard({
           ))}
         </details>
       </section>
-      {mode === "student" ? (
-        <div className="diagnose-cta">
-          <p>感觉还有些地方不太清楚？</p>
-          <button className="button dark" onClick={onDiagnose}>
-            我学不会这个 <ArrowUpRight size={18} />
-          </button>
-          <small>沿着前置关系，找一个复习起点。</small>
-        </div>
-      ) : (
+      {mode === "teacher" && (
         <>
           <section className="teacher-details">
             <h3>

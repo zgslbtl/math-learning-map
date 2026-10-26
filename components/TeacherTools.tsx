@@ -1,6 +1,6 @@
 "use client";
 import { useState } from "react";
-import { byId, traverse } from "@/lib/graph";
+import { byId } from "@/lib/graph";
 import type { Dependency } from "@/lib/types";
 export default function TeacherTools({
   id,
@@ -13,9 +13,20 @@ export default function TeacherTools({
 }) {
   const [generated, setGenerated] = useState(false),
     [message, setMessage] = useState("");
-  const path = [...traverse(id, "in", edges), id].sort(
-    (a, b) => byId[a].y - byId[b].y,
-  );
+  // Order core prerequisites before dependents; supporting relations stay contextual.
+  const path: string[] = [];
+  const visited = new Set<string>();
+  function visit(node: string) {
+    if (visited.has(node)) return;
+    visited.add(node);
+    edges
+      .filter(
+        (e) => e.target === node && e.relation_type === "hard_prerequisite",
+      )
+      .forEach((e) => visit(e.source));
+    path.push(node);
+  }
+  visit(id);
   async function copy() {
     try {
       await navigator.clipboard.writeText(location.href);
@@ -48,10 +59,10 @@ export default function TeacherTools({
       canvas.width = 1600;
       canvas.height = 1320;
       const c = canvas.getContext("2d")!;
-      c.fillStyle = "#f5f3ee";
+      c.fillStyle = "#080d14";
       c.fillRect(0, 0, 1600, 1320);
       c.drawImage(image, 0, 80, 1600, 1200);
-      c.fillStyle = "#171817";
+      c.fillStyle = "#F2F4F6";
       c.font = "26px sans-serif";
       c.fillText(`${byId[id].name_zh} · 教学路径 / Math Learning Map`, 50, 45);
       c.font = "16px sans-serif";
@@ -84,7 +95,7 @@ export default function TeacherTools({
       </button>
       {generated && (
         <div className="generated-path">
-          <p>按示意进阶排列 · {path.length} 个知识点</p>
+          <p>按核心前置关系排序 · {path.length} 个知识点</p>
           <ol>
             {path.map((n) => (
               <li key={n}>{byId[n].name_zh}</li>

@@ -1,0 +1,530 @@
+/* Final layout rules: content adapts to available space, never scales the UI. */
+.hero-atlas-layout > *,
+.explorer-body > *,
+.diagnosis-layout > *,
+.search-wrap,
+.detail-panel,
+.teacher-panel {
+  min-width: 0;
+}
+img,
+video,
+canvas {
+  max-width: 100%;
+}
+.site-header nav {
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+.search-wrap input {
+  min-width: 0;
+  width: 100%;
+}
+.explorer {
+  height: 100dvh;
+  min-height: 0;
+  overflow: hidden;
+}
+.explorer-body {
+  min-height: 0;
+}
+.detail-panel,
+.filters {
+  overscroll-behavior: contain;
+  scrollbar-gutter: stable;
+}
+.explorer-status {
+  flex-wrap: wrap;
+  row-gap: 5px;
+}
+.teacher-grid {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr));
+}
+.teacher-grid .wide {
+  grid-column: 1/-1;
+}
+.teacher-panel p,
+.teacher-panel li,
+.metadata dd,
+.knowledge-card p {
+  overflow-wrap: anywhere;
+}
+.hero-atlas {
+  min-height: calc(100svh - 76px);
+}
+.hero-atlas-layout {
+  min-height: 0;
+}
+.hero-network-stage {
+  min-height: clamp(460px, 72svh, 780px);
+}
+.hero-stage-frame {
+  min-height: 0;
+}
+.hero-stage-top,
+.hero-stage-bottom {
+  flex-shrink: 0;
+}
+.hero-narrative {
+  padding: 25px 0;
+}
+.hero-atlas h1 {
+  font-size: clamp(40px, 4.1vw, 76px);
+  white-space: normal;
+}
+.hero-concept-links {
+  max-width: 100%;
+}
+.diagnosis-graph {
+  height: clamp(330px, 59svh, 620px);
+}
+@media (min-width: 1200px) {
+  .explorer-body {
+    grid-template-columns: clamp(170px, 13vw, 220px) minmax(0, 1fr) clamp(
+        320px,
+        26vw,
+        420px
+      );
+  }
+  .teacher-explorer .explorer-body {
+    grid-template-columns: 170px minmax(0, 1fr) minmax(440px, 44vw);
+  }
+}
+@media (min-width: 901px) and (max-width: 1199px) {
+  .explorer-body,
+  .teacher-explorer .explorer-body {
+    grid-template-columns: minmax(0, 1fr) minmax(300px, 35vw);
+  }
+  .teacher-explorer .explorer-body {
+    grid-template-columns: minmax(0, 1fr) minmax(350px, 44vw);
+  }
+  .filters {
+    display: none;
+    position: absolute;
+    inset: 8px auto 8px 8px;
+    width: 245px;
+    max-width: calc(100% - 16px);
+    z-index: 30;
+    border: 1px solid var(--line);
+    box-shadow: 12px 12px 40px #0007;
+  }
+  .filters-open .filters {
+    display: flex;
+    inset: 8px auto 8px 8px;
+    width: 245px;
+  }
+  .mobile-filter-button {
+    display: flex;
+  }
+  .teacher-grid {
+    grid-template-columns: 1fr;
+  }
+  .teacher-grid .wide {
+    grid-column: auto;
+  }
+  .hero-atlas-layout {
+    grid-template-columns: minmax(310px, 0.85fr) minmax(0, 1.15fr);
+    gap: 10px;
+  }
+  .hero-stage-top {
+    padding: 15px 0;
+    font-size: 7px;
+  }
+  .hero-atlas h1 {
+    font-size: clamp(38px, 4.2vw, 49px);
+  }
+}
+@media (max-width: 900px) {
+  .site-header {
+    height: auto;
+    min-height: 76px;
+    padding: 18px 5%;
+    gap: 15px;
+  }
+  .site-header nav {
+    gap: 15px;
+  }
+  .site-header nav a {
+    font-size: 11px;
+  }
+  .hero-atlas {
+    padding: 20px 5%;
+    min-height: 0;
+  }
+  .hero-atlas-layout {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 10px;
+    padding: 0;
+  }
+  .hero-narrative {
+    display: contents;
+  }
+  .hero-kicker {
+    grid-row: 1;
+    margin: 15px 0 0;
+  }
+  .hero-atlas h1 {
+    grid-row: 2;
+    font-size: clamp(38px, 6vw, 58px);
+    margin: 10px 0;
+  }
+  .hero-atlas .english-headline {
+    grid-row: 3;
+    margin: 0;
+  }
+  .hero-atlas .hero-description {
+    grid-row: 4;
+    margin: 8px 0;
+    max-width: 100%;
+  }
+  .hero-main-cta {
+    grid-row: 5;
+    justify-self: start;
+    min-width: 240px;
+  }
+  .hero-network-stage {
+    grid-row: 6;
+    min-height: 0;
+    height: clamp(320px, 62vw, 560px);
+    width: 100%;
+  }
+  .hero-stage-frame {
+    height: auto;
+    min-height: 0;
+    flex: 1;
+  }
+  .hero-stage-top {
+    display: none;
+  }
+  .hero-stage-bottom {
+    padding: 5px 10px;
+    font-size: 8px;
+  }
+  .hero-concept-links {
+    grid-row: 7;
+    margin: 5px 0 20px;
+    max-width: none;
+    width: 100%;
+  }
+  .hero-concept-links a {
+    grid-template-columns: 30px 1fr 20px;
+  }
+  .hero-ruler {
+    display: none;
+  }
+  .explorer {
+    height: auto;
+    min-height: 100dvh;
+    overflow: visible;
+  }
+  .explorer-header {
+    height: 68px;
+    padding: 0 18px;
+    gap: 12px;
+  }
+  .explorer-toolbar {
+    height: auto;
+    min-height: 64px;
+    padding: 12px 18px;
+    gap: 10px;
+    position: relative;
+  }
+  .map-title,
+  .how-link {
+    display: none;
+  }
+  .search-wrap {
+    max-width: none;
+    flex: 1;
+  }
+  .mobile-filter-button {
+    display: flex;
+    padding: 11px;
+    flex-shrink: 0;
+  }
+  .explorer-body,
+  .teacher-explorer .explorer-body {
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+  }
+  .graph-area,
+  .has-selection.graph-area {
+    height: clamp(380px, 68svh, 650px);
+    flex: none;
+    order: 0;
+  }
+  .graph-canvas,
+  .has-selection .graph-canvas,
+  .has-selection.mobile-map-expanded .graph-canvas {
+    display: block;
+    flex: 1;
+    height: auto;
+    min-height: 0;
+  }
+  .graph-canvas > svg {
+    height: 100%;
+    width: 100%;
+  }
+  .has-selection .trace-tabs {
+    display: flex;
+  }
+  .has-selection .domain-legend {
+    display: flex;
+  }
+  .has-selection .focus-legend {
+    display: none;
+  }
+  .mobile-learning-path {
+    display: none;
+  }
+  .detail-panel {
+    order: 1;
+    overflow: visible;
+    border-left: 0;
+    border-top: 1px solid var(--line);
+    width: 100%;
+  }
+  .empty-detail {
+    padding: 25px;
+  }
+  .empty-illustration {
+    height: 60px;
+  }
+  .reading-guide {
+    margin-top: 25px;
+  }
+  .filters,
+  .filters-open .filters {
+    position: absolute;
+    inset: 8px auto auto 8px;
+    width: min(280px, calc(100% - 16px));
+    max-height: min(620px, calc(100svh - 155px));
+    overflow: auto;
+    z-index: 30;
+    background: #101923;
+    box-shadow: 12px 15px 40px #0008;
+    border: 1px solid var(--line);
+  }
+  .filters {
+    display: none;
+  }
+  .filters-open .filters {
+    display: flex;
+  }
+  .teacher-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .teacher-grid .wide {
+    grid-column: 1/-1;
+  }
+  .map-stage-label {
+    display: none;
+  }
+  .map-breadcrumb {
+    padding: 15px 18px;
+  }
+  .trace-tabs {
+    top: 44px;
+    left: 18px;
+  }
+  .domain-legend {
+    flex-wrap: wrap;
+  }
+  .explorer-status {
+    padding: 15px 18px;
+  }
+  .diagnosis-layout {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+  .diagnosis-graph {
+    position: relative;
+    top: auto;
+    height: clamp(330px, 60svh, 520px);
+  }
+  .diagnosis-workspace {
+    padding: 25px 5%;
+  }
+  .diagnosis-workspace > h1 {
+    font-size: clamp(28px, 4.5vw, 42px);
+  }
+}
+@media (max-width: 480px) {
+  .site-header {
+    align-items: flex-start;
+    flex-direction: column;
+    padding: 14px 5%;
+    gap: 14px;
+  }
+  .site-header nav {
+    width: 100%;
+    justify-content: space-between;
+    gap: 8px;
+  }
+  .site-header nav .nav-github {
+    display: block;
+  }
+  .site-header nav a {
+    font-size: 10px;
+  }
+  .brand {
+    max-width: 100%;
+  }
+  .hero-atlas h1 {
+    font-size: clamp(31px, 8.5vw, 40px);
+  }
+  .hero-atlas .english-headline {
+    font-size: 19px;
+  }
+  .hero-atlas .hero-description {
+    font-size: 13px;
+  }
+  .hero-network-stage {
+    height: 330px;
+  }
+  .hero-stage-bottom {
+    letter-spacing: 0;
+  }
+  .hero-stage-bottom small {
+    font-size: 8px;
+  }
+  .hero-main-cta {
+    width: 100%;
+    min-width: 0;
+  }
+  .explorer-header .brand {
+    font-size: 11px;
+  }
+  .explorer-header .brand small {
+    font-size: 5px;
+  }
+  .explorer-header .brand-mark {
+    font-size: 28px;
+  }
+  .explorer-header {
+    padding: 0 12px;
+    gap: 8px;
+  }
+  .mode-toggle {
+    margin-left: auto;
+    flex-shrink: 0;
+  }
+  .mode-toggle button {
+    padding: 9px 8px;
+    font-size: 11px;
+  }
+  .mode-toggle span,
+  .back-home {
+    display: none;
+  }
+  .explorer-toolbar {
+    padding: 10px 12px;
+  }
+  .search-wrap {
+    gap: 7px;
+    padding: 10px;
+  }
+  .search-wrap input {
+    font-size: 12px;
+  }
+  .search-wrap kbd {
+    display: none;
+  }
+  .graph-area,
+  .has-selection.graph-area {
+    height: 440px;
+  }
+  .trace-tabs button {
+    font-size: 10px;
+    padding: 8px;
+  }
+  .graph-top-caption {
+    display: none;
+  }
+  .graph-bottom-caption {
+    font-size: 8px;
+  }
+  .graph-controls {
+    bottom: 26px;
+    left: 12px;
+  }
+  .domain-legend {
+    padding: 10px 12px;
+    gap: 10px;
+    font-size: 9px;
+  }
+  .teacher-grid {
+    grid-template-columns: 1fr;
+  }
+  .teacher-grid .wide {
+    grid-column: auto;
+  }
+  .knowledge-heading,
+  .teacher-panel > header {
+    padding: 22px;
+  }
+  .teacher-panel h1,
+  .knowledge-heading h1 {
+    font-size: 30px;
+  }
+  .diagnosis-layout .answer-buttons {
+    gap: 6px;
+  }
+  .diagnosis-layout .answer-buttons button {
+    padding: 12px 8px;
+    font-size: 13px;
+  }
+  .diagnosis-layout .diagnosis-question {
+    padding: 20px;
+  }
+  .diagnosis-workspace > h1 {
+    line-height: 1.5;
+  }
+  .diagnosis-progress {
+    flex-wrap: wrap;
+  }
+  .diagnosis-graph {
+    height: 350px;
+  }
+  .explorer-status > span {
+    font-size: 8px;
+  }
+}
+@media (min-width: 901px) and (max-height: 720px) {
+  .explorer-header {
+    height: 60px;
+  }
+  .explorer-toolbar {
+    height: 56px;
+    min-height: 56px;
+  }
+  .explorer-status {
+    padding-top: 8px;
+    padding-bottom: 8px;
+  }
+  .map-breadcrumb {
+    padding-top: 12px;
+    padding-bottom: 12px;
+  }
+  .trace-tabs {
+    top: 40px;
+  }
+  .domain-legend {
+    padding-top: 8px;
+    padding-bottom: 8px;
+  }
+  .hero-atlas-layout {
+    padding: 0;
+  }
+  .hero-narrative {
+    padding: 20px 0;
+  }
+  .hero-concept-links {
+    margin-top: 20px;
+  }
+  .hero-atlas h1 {
+    font-size: clamp(38px, 4vw, 60px);
+  }
+}

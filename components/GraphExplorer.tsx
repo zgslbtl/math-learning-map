@@ -1,6 +1,7 @@
 "use client";
 import { useMemo, useState, useCallback, useRef, useEffect } from "react";
 import Link from "next/link";
+import { useRouter } from "next/navigation";
 import { SlidersHorizontal, ArrowLeft } from "lucide-react";
 import { Brand } from "./Brand";
 import { topics, dependencies, byId, eligible, domains } from "@/lib/graph";
@@ -10,10 +11,12 @@ import SearchBar from "./SearchBar";
 import FilterPanel from "./FilterPanel";
 import GraphCanvas from "./GraphCanvas";
 import KnowledgeCard from "./KnowledgeCard";
+import TeacherConceptPanel from "./TeacherConceptPanel";
 import RelationshipCard from "./RelationshipCard";
 import DiagnosisFlow from "./DiagnosisFlow";
 export default function GraphExplorer({ initialId }: { initialId?: string }) {
   const s = useExplorer(initialId);
+  const router = useRouter();
   const panelRef = useRef<HTMLElement>(null);
   const [edge, setEdge] = useState<Dependency | null>(null),
     [diagnosis, setDiagnosis] = useState<string | null>(null),
@@ -81,7 +84,9 @@ export default function GraphExplorer({ initialId }: { initialId?: string }) {
   const selected =
     s.selectedNode && visibleIds.has(s.selectedNode) ? s.selectedNode : null;
   return (
-    <div className={`explorer ${arriving ? "map-arriving" : ""}`}>
+    <div
+      className={`explorer ${s.mode === "teacher" ? "teacher-explorer" : ""} ${arriving ? "map-arriving" : ""}`}
+    >
       <header className="explorer-header">
         <Brand />
         <Link href="/" className="back-home">
@@ -258,6 +263,16 @@ export default function GraphExplorer({ initialId }: { initialId?: string }) {
               onReview={select}
               onNarrow={narrow}
             />
+          ) : selected && s.mode === "teacher" ? (
+            <TeacherConceptPanel
+              key={selected}
+              id={selected}
+              edges={contextualEdges}
+              onSelect={select}
+              onEdge={setEdge}
+              onClose={() => select(null)}
+              onTrace={s.setFocusedPath}
+            />
           ) : selected ? (
             <KnowledgeCard
               key={selected}
@@ -269,7 +284,7 @@ export default function GraphExplorer({ initialId }: { initialId?: string }) {
               onClose={() => select(null)}
               onDiagnose={() => {
                 setEdge(null);
-                setDiagnosis(selected);
+                router.push(`/diagnose?node=${selected}`);
               }}
               onTrace={s.setFocusedPath}
             />

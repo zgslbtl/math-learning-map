@@ -18,7 +18,7 @@ export function Header() {
         <Link href="/map">
           探索地图 <span>↗</span>
         </Link>
-        <Link href="/methodology">构建方法</Link>
+        <Link href="/map?mode=teacher&node=quadratic-function">教师模式</Link>
         <Link href="/about">关于项目</Link>
         <Link href="/github" className="nav-github">
           GitHub ↗

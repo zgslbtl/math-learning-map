@@ -3,7 +3,9 @@
 import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { topics, dependencies, domains, eligible } from "@/lib/graph";
+import { dependencies, domains, eligible } from "@/lib/graph";
+
+import { visualTopics as topics } from "@/lib/graph-visuals";
 
 const featured = [
   {
@@ -50,10 +52,12 @@ function project(angle: number) {
       return [
         topic.id,
         {
-          x: 450 + turnedX * 390 * perspective,
-          y: 340 + (y * 335 + turnedZ * 48) * perspective,
-          z: turnedZ,
-          scale: perspective,
+          x: Math.round((450 + turnedX * 390 * perspective) * 100) / 100,
+          y:
+            Math.round((340 + (y * 335 + turnedZ * 48) * perspective) * 100) /
+            100,
+          z: Math.round(turnedZ * 1000) / 1000,
+          scale: Math.round(perspective * 1000) / 1000,
         },
       ];
     }),
@@ -69,7 +73,7 @@ export default function HeroLanding() {
 
   useEffect(() => {
     const motion = window.matchMedia("(prefers-reduced-motion: reduce)");
-    if (motion.matches) return;
+    if (motion.matches || hovered || entering) return;
     let frame = 0;
     let last = 0;
     const tick = (now: number) => {
@@ -83,7 +87,7 @@ export default function HeroLanding() {
     };
     frame = requestAnimationFrame(tick);
     return () => cancelAnimationFrame(frame);
-  }, []);
+  }, [hovered, entering]);
 
   function enter(href: string, id = "overview") {
     if (entering) return;
@@ -168,11 +172,36 @@ export default function HeroLanding() {
               }}
             >
               <defs>
+                <filter
+                  id="hero-glow"
+                  x="-200%"
+                  y="-200%"
+                  width="500%"
+                  height="500%"
+                >
+                  <feGaussianBlur stdDeviation="7" />
+                  <feMerge>
+                    <feMergeNode />
+                    <feMergeNode in="SourceGraphic" />
+                  </feMerge>
+                </filter>
                 <radialGradient id="hero-node-shade">
                   <stop offset="0" stopColor="#fff" stopOpacity=".72" />
                   <stop offset="1" stopColor="#fff" stopOpacity="0" />
                 </radialGradient>
               </defs>
+              <g aria-hidden="true" pointerEvents="none">
+                {Array.from({ length: 90 }, (_, i) => (
+                  <circle
+                    key={i}
+                    cx={(i * 173.17) % 900}
+                    cy={(i * 97.73) % 700}
+                    r={i % 7 === 0 ? 1.4 : 0.6}
+                    fill={i % 3 === 0 ? "#ffc27e" : "#80b7df"}
+                    opacity={0.08 + (i % 4) * 0.04}
+                  />
+                ))}
+              </g>
               {dependencies
                 .filter((edge) => eligible(edge))
                 .map((edge) => {
@@ -189,7 +218,13 @@ export default function HeroLanding() {
                       y1={source.y}
                       x2={target.x}
                       y2={target.y}
-                      stroke={emphasized ? "#755b43" : "#8c7e69"}
+                      stroke={
+                        emphasized
+                          ? "#ffe2ac"
+                          : domainColor[
+                              topics.find((t) => t.id === edge.source)!.domain
+                            ]
+                      }
                       strokeWidth={
                         emphasized
                           ? 1.7
@@ -215,11 +250,20 @@ export default function HeroLanding() {
               {topics.map((topic) => {
                 const point = points[topic.id];
                 const active = hovered === topic.id || entering === topic.id;
-                const radius = (topic.importance === 2 ? 7 : 4.6) * point.scale;
+                const radius =
+                  (topic.importance === 2 ? 11 : 6.5) * point.scale;
                 return (
                   <g
                     key={topic.id}
                     className="hero-graph-node"
+                    role="link"
+                    tabIndex={0}
+                    onFocus={() => setHovered(topic.id)}
+                    onBlur={() => setHovered(null)}
+                    onKeyDown={(event) => {
+                      if (event.key === "Enter")
+                        enter(`/map?node=${topic.id}`, topic.id);
+                    }}
                     aria-label={`${topic.name_zh} · 点击进入地图`}
                     onClick={() => enter(`/map?focus=${topic.id}`, topic.id)}
                     onMouseEnter={() => setHovered(topic.id)}
@@ -237,13 +281,15 @@ export default function HeroLanding() {
                         cy={point.y}
                         r={radius * 3.5}
                         fill={domainColor[topic.domain]}
-                        opacity={active ? 0.13 : 0.07}
+                        opacity={active ? 0.2 : 0.12}
+                        filter="url(#hero-glow)"
                       />
                     )}
                     <circle
                       cx={point.x}
                       cy={point.y}
                       r={radius}
+                      filter="url(#hero-glow)"
                       fill={domainColor[topic.domain]}
                       stroke="#f7f4ec"
                       strokeWidth="2"
@@ -254,9 +300,9 @@ export default function HeroLanding() {
                         x={point.x + 13}
                         y={point.y - 10}
                         fontSize={active ? 16 : 12}
-                        fill="#34342f"
+                        fill="#e6eef7"
                         paintOrder="stroke"
-                        stroke="#f8f6f0"
+                        stroke="#080d14"
                         strokeWidth="4"
                       >
                         {topic.name_zh}

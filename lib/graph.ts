@@ -5,7 +5,11 @@ import clusters from "@/data/clusters.json";
 import type { Topic, Dependency } from "./types";
 export const topics = topicData as Topic[];
 export const dependencies = edgeData as Dependency[];
-export const domains = clusters;
+const glowColors = ["#FFA65E", "#65C8FF", "#59D2AC", "#AE8DFF"];
+export const domains = clusters.map((domain, index) => ({
+  ...domain,
+  color: glowColors[index],
+}));
 export const byId = Object.fromEntries(topics.map((t) => [t.id, t]));
 export const graph = new MultiDirectedGraph();
 topics.forEach((t) => graph.addNode(t.id, { ...t }));

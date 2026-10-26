@@ -1,8 +1,13 @@
 "use client";
 import { useState, useRef, useEffect, useCallback } from "react";
 import { Plus, Minus, Maximize2 } from "lucide-react";
-import { topics, byId, domains, traverse, relationLabels } from "@/lib/graph";
+import { domains, traverse, relationLabels } from "@/lib/graph";
 import type { Dependency } from "@/lib/types";
+import {
+  visualTopics as topics,
+  visualById as byId,
+  centers,
+} from "@/lib/graph-visuals";
 type Camera = { x: number; y: number; w: number; h: number };
 const overview = { x: -5, y: 0, w: 1220, h: 970 };
 export default function GraphCanvas({
@@ -103,7 +108,7 @@ export default function GraphCanvas({
         <span>
           {selected ? "LOCAL KNOWLEDGE NETWORK" : "THE MATHEMATICS LANDSCAPE"}
         </span>
-        <span>由浅入深 ↓</span>
+        <span>四个领域 · 相互连接</span>
       </div>
       <svg
         id="learning-graph"
@@ -138,8 +143,16 @@ export default function GraphCanvas({
           setCamera(c);
         }}
         onPointerUp={() => (drag.current = null)}
+        onPointerCancel={() => (drag.current = null)}
       >
         <defs>
+          <filter id="node-glow" x="-200%" y="-200%" width="500%" height="500%">
+            <feGaussianBlur stdDeviation="9" />
+            <feMerge>
+              <feMergeNode />
+              <feMergeNode in="SourceGraphic" />
+            </feMerge>
+          </filter>
           <marker
             id="arrow"
             viewBox="0 0 10 10"
@@ -152,7 +165,7 @@ export default function GraphCanvas({
             <path
               d="M 1 1 L 8 5 L 1 9"
               fill="none"
-              stroke="#8f7c68"
+              stroke="#ffc582"
               strokeWidth="1.2"
             />
           </marker>
@@ -162,7 +175,7 @@ export default function GraphCanvas({
             height="35"
             patternUnits="userSpaceOnUse"
           >
-            <circle cx="1" cy="1" r=".65" fill="#d4d0c6" />
+            <circle cx="1" cy="1" r=".65" fill="#273749" />
           </pattern>
         </defs>
         <rect
@@ -185,36 +198,40 @@ export default function GraphCanvas({
               <ellipse
                 key={domain.id}
                 className="domain-atmosphere"
-                cx={cx}
-                cy={cy}
+                cx={Number(cx.toFixed(2))}
+                cy={Number(cy.toFixed(2))}
                 rx={domain.id === "number_algebra" ? 240 : 185}
                 ry={domain.id === "number_algebra" ? 400 : 270}
                 fill={domain.color}
-                opacity=".045"
+                opacity=".035"
               />
             );
           })}
-        {!selected && (
-          <g
-            className="domain-labels"
-            fill="#8a877d"
-            fontSize="15"
-            letterSpacing="2"
-          >
-            <text x="220" y="30">
-              数 与 代 数
-            </text>
-            <text x="650" y="30">
-              图 形 与 几 何
-            </text>
-            <text x="900" y="30">
-              统 计 与 概 率
-            </text>
-            <text x="1070" y="940">
-              综 合 与 实 践
-            </text>
-          </g>
-        )}
+        {!selected &&
+          domains.map((domain) => (
+            <g key={domain.id} aria-hidden="true">
+              <ellipse
+                cx={centers[domain.id][0]}
+                cy={centers[domain.id][1]}
+                rx="265"
+                ry="195"
+                fill="none"
+                stroke={domain.color}
+                strokeOpacity=".12"
+                strokeDasharray="2 7"
+              />
+              <text
+                x={centers[domain.id][0]}
+                y={centers[domain.id][1] - 205}
+                textAnchor="middle"
+                fill={domain.color}
+                fontSize="19"
+                letterSpacing="3"
+              >
+                {domain.name_zh}
+              </text>
+            </g>
+          ))}
         {edges
           .filter((e) => visibleIds.has(e.source) && visibleIds.has(e.target))
           .map((e) => {
@@ -243,7 +260,11 @@ export default function GraphCanvas({
                   d={d}
                   fill="none"
                   stroke={
-                    e.review_status === "candidate" ? "#887397" : "#988570"
+                    e.review_status === "candidate"
+                      ? "#AE8DFF"
+                      : selected && isActive
+                        ? "#ffc582"
+                        : domains.find((d) => d.id === a.domain)!.color
                   }
                   strokeWidth={
                     selected && isActive
@@ -334,22 +355,23 @@ export default function GraphCanvas({
                 <circle
                   cx={t.x}
                   cy={t.y}
-                  r={chosen ? 13 : t.importance === 2 ? 9 : 6}
+                  r={chosen ? 19 : t.importance === 2 ? 12 : 8}
+                  filter="url(#node-glow)"
                   fill={color}
-                  stroke="#f5f3ee"
-                  strokeWidth="2"
+                  stroke="#080d14"
+                  strokeWidth="1"
                 />
                 {label && (
                   <text
                     x={t.x}
                     y={t.y + (chosen ? 48 : 29)}
                     textAnchor="middle"
-                    fill={chosen ? "#171817" : "#57574e"}
+                    fill={chosen ? "#fff5dd" : "#c5d4e4"}
                     fontFamily="Arial, sans-serif"
                     fontWeight={chosen ? 600 : 400}
                     fontSize={chosen ? 23 : 16}
                     paintOrder="stroke"
-                    stroke="#f5f3ee"
+                    stroke="#080d14"
                     strokeWidth="5"
                     strokeLinejoin="round"
                   >

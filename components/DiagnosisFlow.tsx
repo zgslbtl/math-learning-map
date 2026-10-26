@@ -24,6 +24,7 @@ export default function DiagnosisFlow({
     queue: diagnosticTraversal(target),
     answers: {} as Record<string, Answer>,
   });
+  const [history, setHistory] = useState<(typeof state)[]>([]);
   const current = state.queue[0];
   const results = reviewCandidates(state.answers);
   const topic = current ? byId[current] : null;
@@ -34,6 +35,7 @@ export default function DiagnosisFlow({
     ]);
   }, [current, target, onNarrow]);
   function answer(a: Answer) {
+    setHistory((h) => [...h, state]);
     setState((s) => advanceDiagnosis(s.queue, s.answers, current, a));
   }
   return (
@@ -51,10 +53,37 @@ export default function DiagnosisFlow({
       </div>
       <div className="diagnosis-progress">
         {Object.entries(state.answers).map(([id, a]) => (
-          <span key={id}>
+          <button
+            key={id}
+            onClick={() => {
+              const index = Object.keys(state.answers).indexOf(id);
+              setState(history[index]);
+              setHistory(history.slice(0, index));
+            }}
+            aria-label={`修改 ${byId[id].name_zh} 的回答`}
+          >
             {byId[id].name_zh} {a === "yes" ? "✓" : a === "unsure" ? "?" : "○"}
-          </span>
+          </button>
         ))}
+      </div>
+      <div className="diagnosis-history-actions">
+        <button
+          disabled={!history.length}
+          onClick={() => {
+            setState(history[history.length - 1]);
+            setHistory(history.slice(0, -1));
+          }}
+        >
+          ← 上一步
+        </button>
+        <button
+          onClick={() => {
+            setState({ queue: diagnosticTraversal(target), answers: {} });
+            setHistory([]);
+          }}
+        >
+          重新开始
+        </button>
       </div>
       {topic ? (
         <div className="diagnosis-question" key={current}>
@@ -109,9 +138,10 @@ export default function DiagnosisFlow({
           )}
           <button
             className="text-link"
-            onClick={() =>
-              setState({ queue: diagnosticTraversal(target), answers: {} })
-            }
+            onClick={() => (
+              setState({ queue: diagnosticTraversal(target), answers: {} }),
+              setHistory([])
+            )}
           >
             <RotateCcw size={14} /> 重新自查
           </button>
