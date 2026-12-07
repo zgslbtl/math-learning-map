@@ -64,7 +64,7 @@ See [QA report](docs/qa-report.md) and [manual journey](docs/user-testing.md).
 
 ## Deploy to Vercel
 
-The current production site is [snappy-crystal-9gfe53f.vercel.app](https://snappy-crystal-9gfe53f.vercel.app). This directory is linked to the Vercel project `lisanlu666-6622/snappy-crystal-9gfe53f` and its private [GitHub repository](https://github.com/zgslbtl/math-learning-map), which requires an invitation to view. Pushes to `main` deploy to production; pushes to other branches create preview deployments. Commit locally and run `git push origin main` to publish a change. The project has `NEXT_PUBLIC_SITE_URL` set for Production and Preview so shared concept pages use the live Open Graph image.
+The current production site is [snappy-crystal-9gfe53f.vercel.app](https://snappy-crystal-9gfe53f.vercel.app). This directory is linked to the Vercel project `lisanlu666-6622/snappy-crystal-9gfe53f` and its public [GitHub repository](https://github.com/zgslbtl/math-learning-map). Pushes to `main` deploy to production; pushes to other branches create preview deployments. Commit locally and run `git push origin main` to publish a change. The project has `NEXT_PUBLIC_SITE_URL` set for Production and Preview so shared concept pages use the live Open Graph image.
 
 No secrets or service dependencies are needed. Environment values are read at build time; redeploy after changing them.
 
